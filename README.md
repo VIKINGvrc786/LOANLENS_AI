@@ -13,8 +13,11 @@ LoanLens AI helps borrowers review selected financial terms in a Key Facts State
 ## Contents
 
 - [Problem](#problem)
+- [Farmer-Specific Problem Context](#farmer-specific-problem-context)
 - [What LoanLens Does](#what-loanlens-does)
 - [Current Features](#current-features)
+- [Agricultural Repayment Planner — Proposed Extension](#agricultural-repayment-planner--proposed-extension)
+- [Regional Language Accessibility — Planned](#regional-language-accessibility--planned)
 - [How It Works](#how-it-works)
 - [Technology Stack and Model Approach](#technology-stack-and-model-approach)
 - [Project Structure](#project-structure)
@@ -40,6 +43,23 @@ A borrower may receive a KFS, sanction letter, loan agreement and repayment info
 LoanLens focuses on a specific part of this problem: helping borrowers understand selected disclosed loan terms and check whether supported monetary values in their KFS and loan agreement appear consistent.
 
 The objective is not to accuse lenders or determine which contractual clause is legally binding. It is to make differences visible, show their source pages where available, and help borrowers ask informed questions.
+
+## Farmer-Specific Problem Context
+
+LoanLens is being shaped to address the financial-document and repayment challenges faced by Indian farmers. Agricultural borrowing may fund seeds, fertilisers, labour, irrigation, machinery, livestock and other farm requirements. A farmer may also have obligations across banks, cooperative institutions, NBFCs, self-help groups or informal sources.
+
+The challenge is not simply access to credit. Loan information can be difficult to interpret, and the timing of repayments may not match the timing of farm income.
+
+Common situations the project aims to help farmers examine include:
+
+- **Complex loan paperwork:** Understanding the KFS, sanction terms, loan agreement, fees, insurance and repayment conditions.
+- **Cost visibility:** Distinguishing the sanctioned amount, amount actually credited, interest, APR where disclosed, processing charges and other costs.
+- **Document differences:** Finding supported differences between values stated in the KFS and loan agreement.
+- **Seasonal income:** Managing repayments when money is received after harvest and sale rather than as a predictable monthly salary.
+- **Multiple obligations:** Considering other loan repayments and essential household or next-season farming expenses before estimating repayment capacity.
+- **Language accessibility:** Making financial explanations easier to understand in a farmer's preferred Indian language.
+
+These are design problems the product seeks to address. Farmers' financial knowledge and borrowing circumstances vary; the product should support understanding without making assumptions about an individual's literacy or capability.
 
 ## What LoanLens Does
 
@@ -159,6 +179,96 @@ The report generator creates a downloadable Markdown report containing:
 - Important limitations and clarifications
 
 The report is informational and does not determine legal enforceability or provide professional financial advice.
+
+---
+
+## Agricultural Repayment Planner — Proposed Extension
+
+The current calculator models a fixed-rate loan with monthly reducing-balance EMI. That is useful for conventional monthly repayment, but it does not represent every agricultural cash-flow pattern.
+
+Farm income often follows a cycle:
+
+```text
+SOWING → INPUT EXPENSES → CROP GROWTH → HARVEST
+      → TRANSPORT / MARKET SALE → PAYMENT RECEIVED
+      → LOAN REPAYMENT
+```
+
+Harvest date and cash-receipt date are not necessarily the same. A farmer may receive payment after transport, grading, storage, sale negotiations or buyer settlement. The planner is intended to use expected or recorded cash-receipt timing rather than assuming that income arrives immediately at harvest.
+
+### Intended workflow
+
+```mermaid
+flowchart TD
+    A["Farmer inputs: crop, location, dates, expected yield and price"] --> B["Farm cash-flow timeline"]
+    B --> C["Estimate sale receipts and farm expenses"]
+    C --> D["Account for household needs and other debt obligations"]
+    D --> E["Estimate repayment capacity by period"]
+    E --> F["Repayment schedule simulator"]
+    F --> G["Monthly EMI"]
+    F --> H["Seasonal instalments"]
+    F --> I["Harvest / sale-linked payment"]
+    F --> J["Lender-approved moratorium or rescheduling scenario"]
+    G --> K["Compare instalments, interest, total repayment and cash shortfall"]
+    H --> K
+    I --> K
+    J --> K
+    K --> L["Stress-test lower yield, lower prices and delayed receipts"]
+    L --> M["Farmer-friendly comparison report"]
+```
+
+### Repayment structures to compare
+
+| Scenario | What it represents | Important consideration |
+|---|---|---|
+| Monthly EMI | Equal monthly instalments | May fall due before farm-sale proceeds arrive |
+| Seasonal instalments | Payments around expected crop cash receipts | Must preserve money for the next crop cycle and essential expenses |
+| Harvest or sale-linked payment | Larger payment after produce is sold and payment is received | A large single payment can create risk if yield, price or buyer payment is lower or delayed |
+| Moratorium / rescheduling | A revised schedule considered with the lender | Interest may continue; lender approval and applicable rules are required |
+
+### Cash-flow logic
+
+The planner is intended to estimate:
+
+`Available cash = farm and other cash receipts − essential expenses`
+
+`Indicative repayment capacity = available cash − other debt obligations − required reserves`
+
+It should not assume that all remaining cash can safely be used to repay a loan. Household essentials, farm operating costs and reserves for the next season must be considered.
+
+### Regulatory and product boundary
+
+RBI's 2025 Income Recognition, Asset Classification and Provisioning Directions for commercial banks state that banks should ensure realistic repayment schedules based on cash flows in consultation with borrowers when granting loans. The directions also require repayment dates, frequency and principal/interest breakup to be disclosed.
+
+RBI's 2026 Kisan Credit Card Directions for commercial banks provide crop-season-based repayment provisions for eligible KCC facilities and cash-flow/income-generation-based repayment periods for allied-activity working capital. Those directions apply to commercial-bank KCC loans sanctioned from 1 January 2027, subject to the directions' transition provisions.
+
+These provisions do **not** give every borrower an unconditional right to choose any repayment date or tenure. A proposed schedule is a planning scenario, not a contractual change. Any change to an existing sanctioned loan must be assessed and approved by the lender. Natural-calamity restructuring is a separate, conditional framework.
+
+Official references:
+- [RBI — Income Recognition, Asset Classification and Provisioning Directions, 2025 (Commercial Banks)](https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13146)
+- [RBI — Commercial Banks: Kisan Credit Card Scheme Directions, 2026](https://www.rbi.org.in/scripts/notificationuser.aspx?Id=13522)
+
+**Development status:** The Agricultural Repayment Planner is a proposed extension. The current repository does not yet implement crop calendars, agricultural cash-flow forecasting, seasonal schedule simulation or lender-approved restructuring workflows. The existing monthly EMI calculator remains the implemented repayment calculator.
+
+---
+
+## Regional Language Accessibility — Planned
+
+LoanLens aims to make financial explanations accessible in the languages borrowers are comfortable using. The proposed language experience includes a language selector and simplified explanations of loan terms, fees, due dates, discrepancies and repayment scenarios.
+
+Potential language coverage includes Hindi, Marathi, Gujarati, Bengali, Tamil, Telugu, Kannada, Malayalam, Punjabi and other Indian languages, with the language list to be finalised based on user needs and translation quality.
+
+The planned implementation should:
+
+- Translate user-facing navigation, instructions, validation messages and explanations.
+- Support borrower inputs and explanations in selected languages where technically validated.
+- Preserve the original contractual wording and source-page references alongside translated explanations.
+- Keep amounts, dates, percentages, formulas and extracted financial values unchanged.
+- Use reviewed financial terminology and simple, locally understandable wording.
+- Fall back to English when a verified translation is unavailable.
+- Test regional fonts and script rendering in the application and generated reports.
+
+**Development status:** Multilingual translation is planned, not a feature currently implemented in the checked-in prototype. Translation must not modify source document values or financial calculations. Translated explanations should be treated as assistance for understanding, not as a replacement for the original loan contract.
 
 ---
 
@@ -442,7 +552,11 @@ The following are potential future improvements and are not represented as compl
 - [ ] Analyse floating-rate benchmarks, spreads and reset clauses.
 - [ ] Expand amortisation and repayment-schedule verification.
 - [ ] Add disbursement reconciliation and optional bank-credit matching.
-- [ ] Add multilingual borrower explanations.
+- [ ] Add multilingual borrower explanations with reviewed Indian-language terminology and reliable script rendering.
+- [ ] Build the Agricultural Repayment Planner with crop-cycle and actual cash-receipt inputs.
+- [ ] Simulate seasonal, quarterly and harvest-linked repayment scenarios alongside monthly EMI.
+- [ ] Add agricultural cash-flow stress tests for lower yield, lower sale prices and delayed buyer payments.
+- [ ] Keep proposed schedules clearly separate from contractual schedules and require lender approval for any rescheduling.
 - [ ] Evaluate source-grounded AI explanations while keeping calculations deterministic.
 - [ ] Implement and test consent, encryption, retention, deletion and access controls.
 - [ ] Add deployment configuration and operational monitoring.
