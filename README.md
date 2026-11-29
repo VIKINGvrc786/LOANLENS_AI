@@ -2,6 +2,8 @@
 
 ### See Every Detail. Understand Every Commitment.
 
+**Live Application:** [Open LoanLens AI](https://loanlensai-j2q3s7yc5c4cvyfbu3rmbn.streamlit.app/)
+
 **An independent borrower-side loan document understanding and verification prototype for India.**
 
 LoanLens AI helps borrowers review selected financial terms in a Key Facts Statement (KFS) and loan agreement, explore repayment scenarios, identify potential differences in supported monetary fields, and prepare questions to clarify with their lender.
