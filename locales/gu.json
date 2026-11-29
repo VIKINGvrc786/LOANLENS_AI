@@ -1,0 +1,346 @@
+{
+  "meta": {
+    "code": "gu",
+    "name": "Gujarati",
+    "native_name": "ગુજરાતી"
+  },
+  "months": [
+    "જાન્યુઆરી",
+    "ફેબ્રુઆરી",
+    "માર્ચ",
+    "એપ્રિલ",
+    "મે",
+    "જૂન",
+    "જુલાઈ",
+    "ઑગસ્ટ",
+    "સપ્ટેમ્બર",
+    "ઑક્ટોબર",
+    "નવેમ્બર",
+    "ડિસેમ્બર"
+  ],
+  "ui": {
+    "page_title": "LoanLens AI",
+    "app_title": "LoanLens AI",
+    "tagline": "દરેક વિગત સ્પષ્ટ જુઓ. દરેક શરત સરળતાથી સમજો.",
+    "intro": "તમારા લોન દસ્તાવેજોની માહિતી ખેડૂતો અને સામાન્ય ગ્રાહકો માટે સરળ ભાષામાં સમજાવતો વિશ્વાસુ સાથી.",
+    "language_label": "ભાષા પસંદ કરો",
+    "language_help": "સમગ્ર એપ, સમજૂતી, પ્રશ્ન-જવાબ અને ડાઉનલોડ થતી રિપોર્ટ તમારી ભાષામાં જુઓ.",
+    "sidebar_nav_title": "ઝડપી વિભાગો",
+    "nav_upload": "1. દસ્તાવેજો અપલોડ કરો",
+    "nav_calculator": "2. હપ્તો (EMI) કેલ્ક્યુલેટર",
+    "nav_verification": "3. દસ્તાવેજ ચકાસણી",
+    "nav_explanation": "4. તમારી લોન સમજો",
+    "nav_qa": "5. લોન અંગે પ્રશ્નો પૂછો",
+    "nav_glossary": "6. બેંક શબ્દોની સરળ માર્ગદર્શિકા",
+    "nav_report": "7. લોન રિપોર્ટ ડાઉનલોડ કરો",
+    "section_upload_header": "1. લોનના દસ્તાવેજો અપલોડ કરો",
+    "upload_kfs_label": "KFS (મુખ્ય તથ્ય પત્રક / Key Facts Statement) અપલોડ કરો",
+    "upload_agreement_label": "લોન કરાર (Loan Agreement) અપલોડ કરો",
+    "upload_instructions": "બેંક તરફથી મળેલ KFS અને Loan Agreement PDF અહીં અપલોડ કરો. તમારા કોઈ પણ આંકડા બદલવામાં આવતા નથી.",
+    "no_selectable_text_warning": "{filename} માં વાંચી શકાય તેવું લખાણ મળ્યું નથી. આ સ્કેન કરેલી PDF હોઈ શકે છે અને તેમાં OCR ની જરૂર પડશે.",
+    "pdf_processing_failed": "PDF ફાઇલ વાંચવામાં મુશ્કેલી આવી: {error}",
+    "kfs_processed_success": "KFS સફળતાપૂર્વક વાંચી લેવાયું છે.",
+    "agreement_processed_success": "લોન કરાર (Loan Agreement) સફળતાપૂર્વક વાંચી લેવાયો છે.",
+    "view_extracted_kfs_text": "KFS માંથી મળેલું પૂરું લખાણ જુઓ",
+    "view_extracted_kfs_fields": "KFS માંથી મળેલી મુખ્ય વિગતો જુઓ",
+    "view_extracted_agreement_text": "કરારમાંથી મળેલું પૂરું લખાણ જુઓ",
+    "view_extracted_agreement_fields": "કરારમાંથી મળેલી મુખ્ય વિગતો જુઓ",
+    "no_text_found": "વાંચી શકાય તેવું લખાણ મળ્યું નથી.",
+    "no_supported_kfs_fields": "KFS માં માન્ય લોન વિગતો મળી નથી.",
+    "no_supported_agreement_fields": "લોન કરારમાં માન્ય લોન વિગતો મળી નથી.",
+    "page_label": "પાનું {page}",
+    "page_unknown": "અજ્ઞાત",
+    "not_available": "ઉપલબ્ધ નથી",
+    "borrower_note_label": "તમારી લોન વિશે નોંધ લખો (વૈકલ્પિક, તમારી ભાષામાં)",
+    "borrower_note_placeholder": "ઉદાહરણ: ખરીફ પાક / ટ્રેક્ટર લોન — બેંક ચાર્જ તપાસવો છે",
+    "borrower_note_help": "તમે તમારી ભાષામાં યાદ રાખવા માટે નોંધ લખી શકો છો. તે તમારી રિપોર્ટમાં સામેલ થશે.",
+    "section_calculator_header": "2. નાણાકીય કેલ્ક્યુલેટર (EMI ગણતરી)",
+    "calculator_intro_kfs": "તમારી મૂળ લોન માહિતી KFS માંથી લેવાઈ છે. નીચે આંકડા બદલીને જુઓ કે તમારો માસિક હપ્તો (EMI) કેવી રીતે બદલાય છે.",
+    "calculator_intro_manual": "ઉપર KFS PDF અપલોડ કરો, અથવા નીચે જાતે લોનની વિગતો ભરો (તમે ગુજરાતી અંકો જેમ કે ૨૫૦૦૦૦ અથવા 500000 પણ લખી શકો છો).",
+    "manual_entry_toggle": "જાતે લોન વિગતો દાખલ કરો (જો હાલ KFS PDF ન હોય તો)",
+    "manual_amount_label": "લોન રકમ (₹)",
+    "manual_rate_label": "વાર્ષિક વ્યાજ દર (%)",
+    "manual_tenure_label": "લોન સમયગાળો (મહિના)",
+    "manual_apply_help": "ટિપ: સ્થાનિક અંકો (જેમ કે ૫૦૦૦૦ અથવા 50000) પણ ચાલશે.",
+    "manual_invalid_input": "કૃપા કરીને માન્ય લોન રકમ (0 થી વધુ), વ્યાજ દર (0–100%) અને સમયગાળો (1–600 મહિના) દાખલ કરો.",
+    "original_loan_details": "મૂળ લોન વિગતો (KFS મુજબ)",
+    "document_loan_amount": "દસ્તાવેજની લોન રકમ",
+    "document_interest_rate": "દસ્તાવેજનો વ્યાજ દર",
+    "document_tenure": "દસ્તાવેજનો સમયગાળો",
+    "months_unit": "{value} મહિના",
+    "original_preserved_caption": "મૂળ દસ્તાવેજના આંકડા અલગ સુરક્ષિત રખાયા છે; કેલ્ક્યુલેટર તેમને બદલતું નથી.",
+    "adjust_scenario_header": "અલગ અંદાજ ચકાસી જુઓ",
+    "reset_to_kfs_btn": "KFS ના મૂળ આંકડા પાછા લાવો",
+    "input_loan_amount": "લોન રકમ (₹)",
+    "input_interest_rate": "વાર્ષિક વ્યાજ દર (%)",
+    "input_tenure_months": "લોન સમયગાળો (મહિના)",
+    "updated_results_header": "અંદાજિત ગણતરીના પરિણામો",
+    "estimated_monthly_emi": "અંદાજિત માસિક હપ્તો (EMI)",
+    "estimated_total_repayment": "કુલ ભરવાની થતી રકમ",
+    "estimated_total_interest": "કુલ અંદાજિત વ્યાજ",
+    "scenario_changed_info": "બદલાયેલો અંદાજ: આ ફક્ત તમારી સમજ અને આયોજન માટે ગણતરી છે, બેંકની નવી શરત નથી.",
+    "scenario_matches_kfs_success": "કેલ્ક્યુલેટરના આંકડા તમારા મૂળ KFS સાથે બરાબર મળે છે.",
+    "formula_caption": "આ ઘટતી બાકી (Reducing Balance) આધારિત માસિક EMI ફોર્મ્યુલા વાપરે છે. તેમાં બેંક ફી, GST કે અન્ય ચાર્જ સામેલ નથી.",
+    "calculation_error": "ગણતરીમાં ભૂલ: {error}",
+    "unlock_calculator_info": "કેલ્ક્યુલેટર ચલાવવા માટે લોન રકમ, વ્યાજ દર અને સમયગાળા સાથેનું KFS અપલોડ કરો — અથવા ઉપર જાતે વિગત ભરવાનો વિકલ્પ ચાલુ કરો.",
+    "section_verification_header": "3. દસ્તાવેજોની ચકાસણી",
+    "verify_btn": "બંને દસ્તાવેજો સરખાવો",
+    "matching_fields_metric": "મળતી વિગતો",
+    "potential_mismatches_metric": "સંભવિત તફાવત",
+    "incomplete_fields_metric": "અધૂરી વિગતો",
+    "verification_results_header": "ચકાસણીના પરિણામો",
+    "kfs_label": "KFS",
+    "agreement_label": "લોન કરાર (Agreement)",
+    "kfs_page_caption": "KFS પાનું {page}",
+    "agreement_page_caption": "કરાર પાનું {page}",
+    "potential_difference_currency": "સંભવિત તફાવત: ₹{amount}",
+    "potential_difference_percentage": "સંભવિત તફાવત: {value}%",
+    "potential_difference_months": "સંભવિત તફાવત: {value} મહિના",
+    "difference_not_calculated": "ચોક્કસ તફાવત ગણી શકાયો નહીં.",
+    "verification_disclaimer": "સંભવિત તફાવત દેખાવો એ છેતરપિંડી કે ભૂલનો પુરાવો નથી, પરંતુ બેંક પાસેથી ખાતરી કરવાની નિશાની છે. દરેક ફેરફાર બેંક પાસેથી લેખિતમાં સ્પષ્ટ કરાવો.",
+    "upload_both_to_verify": "બંને દસ્તાવેજોની સરખામણી કરવા માટે KFS અને Loan Agreement બંને અપલોડ કરો.",
+    "upload_to_begin_verification": "ચકાસણી શરૂ કરવા ઉપર KFS અને Loan Agreement અપલોડ કરો.",
+    "section_explanation_header": "4. તમારી લોન સરળ ભાષામાં સમજો",
+    "loan_explanation_subheader": "સરળ શબ્દોમાં લોન સારાંશ",
+    "lender_questions_subheader": "બેંક અથવા ધિરાણકર્તાને પૂછવા જેવા પ્રશ્નો",
+    "explanation_disclaimer": "આ સમજૂતી તમારા દસ્તાવેજના આંકડાઓ પરથી નક્કી નિયમો મુજબ તૈયાર કરાઈ છે. આ કાનૂની કે નાણાકીય સલાહ નથી.",
+    "unlock_explanation_info": "સરળ સમજૂતી જોવા બંને દસ્તાવેજો અપલોડ કરો અને 'બંને દસ્તાવેજો સરખાવો' બટન દબાવો.",
+    "section_qa_header": "5. તમારી ભાષામાં પ્રશ્નો પૂછો",
+    "section_glossary_header": "6. બેંક શબ્દોની સરળ સમજ",
+    "glossary_intro": "બેંકના કાગળોમાં KFS, APR અને EMI જેવા અંગ્રેજી શબ્દો હોય છે. સરળ ભાષામાં તેમનો અર્થ અહીં સમજો:",
+    "section_report_header": "7. લોન સ્પષ્ટતા રિપોર્ટ ડાઉનલોડ કરો",
+    "report_ready_text": "તમારો લોન સારાંશ, EMI ગણતરી, ચકાસણી અને બેંકને પૂછવાના પ્રશ્નો તમારી પસંદ કરેલી ભાષામાં તૈયાર છે.",
+    "download_pdf_btn": "PDF રિપોર્ટ ડાઉનલોડ કરો",
+    "download_md_btn": "Markdown રિપોર્ટ ડાઉનલોડ કરો",
+    "unlock_report_info": "રિપોર્ટ બનાવવા બંને દસ્તાવેજો અપલોડ કરીને ચકાસણી પૂર્ણ કરો (અથવા કેલ્ક્યુલેટર વાપરો).",
+    "footer_text": "LoanLens AI | ખેડૂતો અને ગ્રાહકો માટે બહુભાષી લોન સાથી | ફક્ત માહિતી માટે.",
+    "privacy_note_caption": "તમારા દસ્તાવેજો ફક્ત આ સત્રની મેમરીમાં જ તપાસાય છે. અંતિમ શરતો હંમેશા બેંક પાસેથી પાક્કી કરો."
+  },
+  "status": {
+    "MATCH": "મેળ ખાય છે",
+    "POTENTIAL_MISMATCH": "સંભવિત તફાવત",
+    "INCOMPLETE": "અધૂરી માહિતી",
+    "MATCH_message": "બંને દસ્તાવેજોમાં આ માહિતી એકસરખી છે.",
+    "POTENTIAL_MISMATCH_message": "KFS અને કરારમાં આ વિગત અલગ દેખાય છે. કઈ શરત લાગુ પડશે તે બેંકને પૂછીને લેખિતમાં લો.",
+    "INCOMPLETE_message": "આ વિગત એક અથવા બંને દસ્તાવેજોમાં સ્પષ્ટ મળી નથી. કૃપા કરીને મૂળ કાગળ જાતે તપાસો.",
+    "INCOMPLETE_compare_error": "બંને દસ્તાવેજોના મૂલ્યની યોગ્ય સરખામણી થઈ શકી નહીં. મૂળ લખાણ જુઓ.",
+    "interest_type_fixed": "નિશ્ચિત દર / Fixed (સમયગાળા દરમિયાન બદલાતો નથી)",
+    "interest_type_floating": "બદલાતો દર / Floating (બજાર દર મુજબ વધી-ઘટી શકે છે)"
+  },
+  "fields": {
+    "loan_amount": {
+      "label": "મંજૂર લોન રકમ (Loan Amount)",
+      "explain": "કોઈ પણ ચાર્જ કાપ્યા પહેલાં બેંકે તમારા માટે મંજૂર કરેલી કુલ લોન રકમ."
+    },
+    "net_disbursed_amount": {
+      "label": "હાથમાં મળતી રકમ (Net Disbursed Amount)",
+      "explain": "પ્રોસેસિંગ ફી, વીમો કે સ્ટેમ્પ ડ્યુટી કાપ્યા પછી તમારા ખાતામાં ખરેખર જમા થતા પૈસા."
+    },
+    "interest_rate": {
+      "label": "વાર્ષિક વ્યાજ દર (Annual Interest Rate)",
+      "explain": "બાકી રહેલી લોન પર દર વર્ષે લાગતો વ્યાજનો દર."
+    },
+    "apr": {
+      "label": "APR (કુલ વાર્ષિક ખર્ચ દર / Annual Percentage Rate)",
+      "explain": "વ્યાજ અને પ્રોસેસિંગ ફી જેવા ફરજિયાત ખર્ચા સહિત લોનનો સાચો વાર્ષિક ખર્ચ."
+    },
+    "interest_type": {
+      "label": "વ્યાજ દરનો પ્રકાર (Fixed / Floating)",
+      "explain": "વ્યાજ દર સ્થિર રહેશે (Fixed) કે આગળ બદલાઈ શકે છે (Floating)."
+    },
+    "tenure_months": {
+      "label": "લોન સમયગાળો (Tenure)",
+      "explain": "આખી લોન પરત ચૂકવવા માટે નક્કી કરેલા કુલ મહિના."
+    },
+    "emi": {
+      "label": "માસિક હપ્તો (EMI)",
+      "explain": "લોન પૂરી ન થાય ત્યાં સુધી દર મહિને ભરવાની નક્કી રકમ."
+    },
+    "processing_fee": {
+      "label": "પ્રોસેસિંગ ફી (₹)",
+      "explain": "લોનની ફાઇલ તૈયાર કરવા અને મંજૂર કરવા માટે બેંક દ્વારા એક વાર લેવાતી ફી."
+    },
+    "processing_fee_percentage": {
+      "label": "પ્રોસેસિંગ ફી (%)",
+      "explain": "કુલ લોન રકમના ટકા મુજબ લેવાતો પ્રોસેસિંગ ચાર્જ."
+    },
+    "insurance_premium": {
+      "label": "વીમા પ્રીમિયમ (Insurance Premium)",
+      "explain": "લોન સાથે જોડાયેલા વીમાનો ખર્ચ. તે ફરજિયાત છે કે મરજિયાત તે બેંકને પૂછો."
+    },
+    "stamp_duty": {
+      "label": "સ્ટેમ્પ ડ્યુટી (Stamp Duty)",
+      "explain": "કાયદેસર લોન કરાર બનાવવા માટે લાગતો સરકારી કર."
+    },
+    "documentation_fee": {
+      "label": "દસ્તાવેજ ફી (Documentation Fee)",
+      "explain": "કાગળની કાર્યવાહી અને દસ્તાવેજ ચકાસણી માટે લેવાતી ફી."
+    },
+    "foreclosure_charge": {
+      "label": "મુદત પહેલાં લોન બંધ કરવાનો ચાર્જ (Foreclosure Charge)",
+      "explain": "નક્કી સમય પહેલાં પૂરી લોન એકસાથે ભરીને બંધ કરતી વખતે લાગતો ચાર્જ."
+    },
+    "foreclosure_charge_percentage": {
+      "label": "મુદત પહેલાં લોન બંધ કરવાનો ચાર્જ (%)",
+      "explain": "મુદત પહેલાં આખી લોન ભરવા પર ટકાવારીમાં લાગતો દંડ."
+    },
+    "prepayment_charge": {
+      "label": "વહેલા આંશિક ચૂકવણી ચાર્જ (Prepayment Charge)",
+      "explain": "હપ્તા ઉપરાંત વચ્ચે વધારાના પૈસા જમા કરીને લોન ઘટાડવા પર લાગતો ચાર્જ."
+    },
+    "prepayment_charge_percentage": {
+      "label": "વહેલા આંશિક ચૂકવણી ચાર્જ (%)",
+      "explain": "વધારાના પૈસા સમય પહેલાં ભરવા પર લાગતો ટકાવારી ચાર્જ."
+    },
+    "penal_charge": {
+      "label": "દંડાત્મક ચાર્જ (Penal Charge)",
+      "explain": "હપ્તો ચૂકી જવાથી કે લોનની શરત ભંગ કરવાથી લાગતો વધારાનો દંડ."
+    },
+    "penal_charge_percentage": {
+      "label": "દંડાત્મક ચાર્જ (%)",
+      "explain": "બાકી રકમ પર ટકાવારી પ્રમાણે લાગતો દંડ."
+    },
+    "late_payment_fee": {
+      "label": "મોડા હપ્તાનો દંડ (Late Payment Fee)",
+      "explain": "નક્કી તારીખ પછી EMI ભરવા પર લાગતો દંડ."
+    },
+    "late_payment_fee_percentage": {
+      "label": "મોડા હપ્તાનો દંડ (%)",
+      "explain": "મોડી ભરાયેલી EMI પર ટકાવારીમાં લાગતો દંડ."
+    },
+    "bounce_charge": {
+      "label": "ચેક / NACH બાઉન્સ ચાર્જ (Bounce Charge)",
+      "explain": "હપ્તો કપાવવાની તારીખે ખાતામાં પૂરતું બેલેન્સ ન હોય ત્યારે લાગતો દંડ."
+    }
+  },
+  "explanations": {
+    "summary_compared": "LoanLens AI એ તમારા KFS અને લોન કરાર વચ્ચેની {count} મુખ્ય વિગતોની સરખામણી કરી છે.",
+    "summary_matches": "{count} વિગત(તો) KFS અને લોન કરારમાં બરાબર મળે છે.",
+    "summary_mismatches": "{count} સંભવિત તફાવત મળ્યા છે. સહી કરતાં પહેલાં બેંક પાસેથી લેખિત સ્પષ્ટતા લો.",
+    "summary_incomplete": "{count} વિગત(તો)માં એક અથવા બંને દસ્તાવેજોમાં માહિતી અધૂરી છે.",
+    "summary_all_match": "તપાસાયેલી બધી માન્ય વિગતો બંને દસ્તાવેજોમાં સરખી છે.",
+    "summary_mismatch_detail": "{field}: KFS માં {kfs_value} દર્શાવેલ છે, જ્યારે કરારમાં {agreement_value} દર્શાવેલ છે.",
+    "summary_emi": "પસંદ કરેલ ગણતરી મુજબ તમારો અંદાજિત માસિક હપ્તો (EMI) દર મહિને {emi} છે.",
+    "summary_total_repayment": "સમગ્ર સમયગાળામાં કુલ અંદાજિત ચુકવણી (મૂળ રકમ + વ્યાજ) {total_repayment} થશે.",
+    "summary_total_interest": "તેમાં કુલ અંદાજિત વ્યાજ {total_interest} છે.",
+    "question_mismatch": "મારા KFS માં {field} માટે {kfs_value} છે, જ્યારે લોન કરારમાં {agreement_value} છે. મારી લોન માટે કઈ વિગત અંતિમ ગણાશે? કૃપા કરીને લેખિતમાં જણાવો.",
+    "question_incomplete": "કૃપા કરીને મારી લોનમાં {field} ની અંતિમ વિગત જણાવો અને KFS તથા કરારમાં તે ક્યાં લખેલી છે તે બતાવો?",
+    "question_default": "કૃપા કરીને લેખિતમાં ખાતરી આપો કે KFS અને લોન કરારની તમામ શરતો સરખી છે અને તે જ અંતિમ લાગુ શરતો છે.",
+    "overall_message": "LoanLens AI તમને તમારા લોનના કાગળો સરળ રીતે સમજવામાં મદદ કરે છે. તફાવત દેખાવો એ છેતરપિંડીનો પુરાવો નથી, પણ બેંકને પૂછવાનો મુદ્દો છે. સહી કે પૈસાની લેવડદેવડ પહેલાં બેંક પાસેથી સીધી ખાતરી કરો."
+  },
+  "report": {
+    "title": "LoanLens AI — લોન સ્પષ્ટતા રિપોર્ટ",
+    "generated": "તૈયાર થયાનો સમય",
+    "language": "રિપોર્ટની ભાષા",
+    "report_type": "ગ્રાહક લોન સમજ રિપોર્ટ",
+    "borrower_note_title": "તમારી નોંધ",
+    "intro": "આ રિપોર્ટ તમારા અપલોડ કરેલા લોન દસ્તાવેજોને કોઈ પણ મૂળ આંકડા બદલ્યા વગર સરળ ભાષામાં સમજાવે છે.",
+    "section_overview": "1. લોનનો સારાંશ (મૂળ KFS મુજબ)",
+    "loan_amount": "મંજૂર લોન રકમ",
+    "interest_rate": "વાર્ષિક વ્યાજ દર",
+    "tenure": "લોન સમયગાળો",
+    "estimated_emi": "અંદાજિત માસિક હપ્તો (EMI)",
+    "section_scenario": "2. નાણાકીય ગણતરી (કેલ્ક્યુલેટર)",
+    "principal": "મૂળ રકમ",
+    "scenario_emi": "અંદાજિત માસિક હપ્તો (EMI)",
+    "total_repayment": "કુલ અંદાજિત ચુકવણી",
+    "total_interest": "કુલ અંદાજિત વ્યાજ",
+    "assumption_1": "ગણતરીનો આધાર: નિશ્ચિત વાર્ષિક વ્યાજ દર અને ઘટતી બાકી (Reducing Balance) માસિક પદ્ધતિ.",
+    "assumption_2": "મૂળ રકમમાં ઉમેરાયેલા ન હોય ત્યાં સુધી બેંક ફી, GST/કર અને વીમા ખર્ચ અલગ ગણાતા નથી.",
+    "section_verification": "3. દસ્તાવેજ ચકાસણી (KFS વિરુદ્ધ કરાર)",
+    "col_field": "લોન મુદ્દો",
+    "col_status": "સ્થિતિ",
+    "col_kfs": "KFS મૂલ્ય",
+    "col_agreement": "કરાર મૂલ્ય",
+    "col_pages": "પાનાં (KFS / કરાર)",
+    "status_label": "સ્થિતિ",
+    "kfs_value_label": "KFS મૂલ્ય",
+    "kfs_page_label": "KFS પાના નંબર",
+    "agreement_value_label": "કરાર મૂલ્ય",
+    "agreement_page_label": "કરાર પાના નંબર",
+    "finding_label": "તારણ",
+    "section_explanation": "4. સરળ ભાષામાં લોન સમજૂતી",
+    "section_questions": "5. બેંક / ધિરાણકર્તાને પૂછવાના પ્રશ્નો",
+    "section_glossary": "6. ઉપયોગી બેંકિંગ શબ્દોનો સરળ અર્થ",
+    "section_clarification": "7. મહત્ત્વપૂર્ણ સ્પષ્ટતા",
+    "section_limitations": "8. મર્યાદાઓ અને સૂચના",
+    "limitation_1": "આ રિપોર્ટ ફક્ત ગ્રાહકની સમજ અને તૈયારી માટે છે.",
+    "limitation_2": "માહિતીની ચોકસાઈ PDF ની ગુણવત્તા પર આધાર રાખે છે.",
+    "limitation_3": "ફક્ત માન્ય લોન વિગતોની જ આપમેળે સરખામણી થાય છે.",
+    "limitation_4": "સંભવિત તફાવત એ છેતરપિંડી કે ગેરકાયદેસરતાનો પુરાવો નથી.",
+    "limitation_5": "આ રિપોર્ટ કોઈ લોન મંજૂર, રદ કે બદલતો નથી.",
+    "limitation_6": "આ બેંકના સત્તાવાર દસ્તાવેજોનું સ્થાન લેતો નથી.",
+    "limitation_7": "આ વ્યાવસાયિક કાનૂની કે નાણાકીય સલાહ નથી.",
+    "pdf_filename": "LoanLens_Clarity_Report_{lang}.pdf",
+    "md_filename": "LoanLens_Clarity_Report_{lang}.md"
+  },
+  "glossary": {
+    "KFS": {
+      "term": "KFS (Key Facts Statement — મુખ્ય તથ્ય પત્રક)",
+      "meaning": "RBI ના નિયમ મુજબ લોન પર સહી કરતાં પહેલાં બેંકે આપવાનું ટૂંકું સારાંશ પત્રક, જેમાં લોન રકમ, વ્યાજ, APR, ફી અને હપ્તો સ્પષ્ટ લખેલો હોય છે."
+    },
+    "loan_amount": {
+      "term": "મંજૂર લોન રકમ (Sanctioned Principal)",
+      "meaning": "કાગળ પર મંજૂર થયેલી કુલ લોન. યાદ રાખો: ફી કે વીમો પહેલાં કપાય તો ખાતામાં આવતા પૈસા (Net Disbursed Amount) ઓછા હોઈ શકે છે, પરંતુ વ્યાજ પૂરી રકમ પર લાગે છે."
+    },
+    "interest_rate_vs_apr": {
+      "term": "વ્યાજ દર વિરુદ્ધ APR (Annual Percentage Rate)",
+      "meaning": "વ્યાજ દર ફક્ત લોનનું વ્યાજ બતાવે છે, જ્યારે APR માં વ્યાજ સાથે પ્રોસેસિંગ ફી જેવા ફરજિયાત ખર્ચા પણ જોડાય છે—એટલે APR સાચો વાર્ષિક ખર્ચ બતાવે છે."
+    },
+    "emi": {
+      "term": "EMI (માસિક સમાન હપ્તો)",
+      "meaning": "દર મહિને ભરવાની નક્કી રકમ. શરૂઆતમાં તેમાં વ્યાજનો ભાગ વધુ હોય છે અને પાછળના મહિનામાં મૂળ રકમ વધુ ઘટે છે."
+    },
+    "reducing_balance": {
+      "term": "ઘટતી બાકી પદ્ધતિ (Reducing Balance)",
+      "meaning": "દર મહિને હપ્તો ભર્યા પછી જેટલી લોન બાકી રહે છે, વ્યાજ ફક્ત તેટલી જ બાકી રકમ પર લાગે છે."
+    },
+    "fixed_vs_floating": {
+      "term": "Fixed (નિશ્ચિત) વિરુદ્ધ Floating (બદલાતો) વ્યાજ દર",
+      "meaning": "Fixed દરમાં હપ્તો બદલાતો નથી. Floating દરમાં બજાર કે RBI ના દર પ્રમાણે હપ્તો અથવા સમયગાળો બદલાઈ શકે છે."
+    },
+    "foreclosure_prepayment": {
+      "term": "Foreclosure અને Prepayment ચાર્જ",
+      "meaning": "સમય પહેલાં વધારાના પૈસા ભરીને લોન ઘટાડવા (Prepayment) કે પૂરી લોન વહેલી બંધ કરવા (Foreclosure) પર લાગતો ચાર્જ."
+    },
+    "penal_bounce": {
+      "term": "દંડાત્મક (Penal) અને NACH/ચેક બાઉન્સ ચાર્જ",
+      "meaning": "હપ્તો મોડો ભરવા અથવા ઓટો-ડેબિટ (NACH) ની તારીખે ખાતામાં પૂરતા પૈસા ન હોવાથી લાગતો દંડ."
+    }
+  },
+  "qa": {
+    "intro": "તમારી ભાષામાં કોઈ પણ પ્રશ્ન લખો (અથવા નીચેના ઝડપી પ્રશ્નો પર ક્લિક કરો) અને તમારી લોન સરળતાથી સમજો.",
+    "input_label": "તમારી લોન વિશે પ્રશ્ન પૂછો",
+    "input_placeholder": "ઉદાહરણ: મારો માસિક EMI કેટલો છે? APR વ્યાજ દર કરતાં વધુ કેમ છે?",
+    "ask_button": "જવાબ જુઓ",
+    "quick_questions_label": "ઝડપી પૂછી શકાય તેવા પ્રશ્નો:",
+    "quick_q_emi": "મારો માસિક હપ્તો (EMI) અને કુલ વ્યાજ કેટલું છે?",
+    "quick_q_apr": "APR શું છે અને તે કેમ મહત્ત્વનું છે?",
+    "quick_q_disbursed": "ખાતામાં આવતા પૈસા લોન રકમ કરતાં ઓછા કેમ છે?",
+    "quick_q_mismatch": "શું મારું KFS અને લોન કરાર મેળ ખાય છે?",
+    "quick_q_early": "શું હું સમય પહેલાં લોન બંધ કરી શકું છું?",
+    "quick_q_late": "હપ્તો મોડો ભરાય કે ખાતામાં પૈસા ન હોય તો શું થાય?",
+    "answer_header": "સરળ જવાબ",
+    "no_question_warning": "કૃપા કરીને ઉપર પ્રશ્ન લખો અથવા નીચેના કોઈ ઝડપી પ્રશ્ન પર ક્લિક કરો.",
+    "no_docs_note": "સૂચન: તમારા ચોક્કસ આંકડા જોવા માટે KFS/કરાર અપલોડ કરો અથવા કેલ્ક્યુલેટરમાં વિગત ભરો.",
+    "ans_emi_with_values": "તમારો અંદાજિત માસિક હપ્તો (**EMI**) દર મહિને **{emi}** છે (**{principal}** પર **{rate}%** વાર્ષિક વ્યાજે **{tenure} મહિના** માટે). કુલ ચુકવણી **{total_repayment}** થશે, જેમાં **{total_interest}** વ્યાજ સામેલ છે.",
+    "ans_emi_general": "**EMI (માસિક હપ્તો)** એ લોન પૂરી થાય ત્યાં સુધી દર મહિને ભરવાની નક્કી રકમ છે. તમારો ચોક્કસ EMI જોવા KFS અપલોડ કરો અથવા કેલ્ક્યુલેટરમાં વિગત ભરો.",
+    "ans_apr_with_values": "તમારો વાર્ષિક વ્યાજ દર **{rate}%** છે, જ્યારે **APR** **{apr}%** છે. APR વધુ હોય છે કારણ કે તેમાં વ્યાજ સાથે પ્રોસેસિંગ ફી જેવા ફરજિયાત ખર્ચ પણ ગણાય છે.",
+    "ans_apr_general": "**APR (Annual Percentage Rate)** વ્યાજ અને પ્રોસેસિંગ ફી જેવા જરૂરી ચાર્જને જોડીને લોનનો સાચો વાર્ષિક ખર્ચ બતાવે છે.",
+    "ans_interest_with_values": "તમારો વાર્ષિક વ્યાજ દર **{rate}%** ({interest_type}) છે. હાલની ગણતરી મુજબ કુલ અંદાજિત વ્યાજ **{total_interest}** છે. તે Fixed છે કે Floating તે બેંકને પૂછો.",
+    "ans_interest_general": "વ્યાજ એ લોન લેવા બદલ બેંકને ચૂકવવાનો વાર્ષિક ખર્ચ છે. ઘટતી બાકી મુજબ બાકી મુદ્દલ પર વ્યાજ ગણાય છે.",
+    "ans_disbursed_with_values": "તમારી મંજૂર લોન રકમ **{loan_amount}** છે, જ્યારે ખાતામાં મળતી રકમ (**Net Disbursed Amount**) **{net_disbursed}** છે. બેંક પ્રોસેસિંગ ફી ({processing_fee}), વીમો કે સ્ટેમ્પ ડ્યુટી પહેલાં કાપી શકે છે.",
+    "ans_disbursed_general": "ઘણીવાર પ્રોસેસિંગ ફી, સ્ટેમ્પ ડ્યુટી અથવા વીમા પ્રીમિયમ શરૂઆતમાં કપાતું હોવાથી ખાતામાં આવતા પૈસા (**Net Disbursed Amount**) મંજૂર લોન કરતાં થોડા ઓછા હોય છે.",
+    "ans_fees_with_values": "દસ્તાવેજોમાં મળેલા ચાર્જ — પ્રોસેસિંગ ફી: **{processing_fee}** ({processing_fee_pct}%), વીમા પ્રીમિયમ: **{insurance}**, સ્ટેમ્પ ડ્યુટી: **{stamp_duty}**, દસ્તાવેજ ફી: **{doc_fee}**. તેમાં કયો ચાર્જ ફરજિયાત છે તે બેંકને પૂછો.",
+    "ans_fees_general": "લોનમાં પ્રોસેસિંગ ફી, સ્ટેમ્પ ડ્યુટી, દસ્તાવેજ ફી અને વીમા પ્રીમિયમ જેવા એક વખતના ખર્ચા હોઈ શકે છે. RBI મુજબ તે KFS માં સ્પષ્ટ હોવા જોઈએ.",
+    "ans_early_with_values": "તમારા દસ્તાવેજ મુજબ — વહેલી લોન બંધ કરવાનો ચાર્જ (**Foreclosure**): **{foreclosure}** ({foreclosure_pct}%); આંશિક વહેલી ચૂકવણી ચાર્જ (**Prepayment**): **{prepayment}** ({prepayment_pct}%). વહેલા પૈસા ભરતાં પહેલાં બેંક પાસેથી લેખિત ખાતરી લો.",
+    "ans_early_general": "**Foreclosure** એટલે પૂરી લોન સમય પહેલાં બંધ કરવી અને **Prepayment** એટલે વચ્ચે વધારાની રકમ ભરવી. ઘણી ફ્લોટિંગ-રેટ લોન પર કોઈ દંડ નથી હોતો; બેંકને પૂછીને ખાતરી કરો.",
+    "ans_late_with_values": "તમારા દસ્તાવેજ મુજબ — મોડા ચુકવણી દંડ (**Late Fee**): **{late_fee}** ({late_fee_pct}%); દંડાત્મક ચાર્જ (**Penal Charge**): **{penal}** ({penal_pct}%); **NACH/ચેક બાઉન્સ ચાર્જ**: **{bounce}**. દંડથી બચવા હપ્તાની તારીખના 1–2 દિવસ પહેલાં ખાતામાં પૂરતું બેલેન્સ રાખો.",
+    "ans_late_general": "જો EMI મોડો ભરાય અથવા ઓટો-ડેબિટ (**NACH**) ના દિવસે ખાતામાં પૈસા ન હોય, તો બેંક દંડ વસૂલે છે અને ક્રેડિટ સ્કોરને પણ અસર થાય છે.",
+    "ans_mismatch_with_values": "તપાસાયેલી **{total}** વિગતોમાંથી **{matches}** મળે છે, **{mismatches}** માં સંભવિત તફાવત છે અને **{incomplete}** અધૂરી છે. {mismatch_list} સહી કરતાં પહેલાં બેંક પાસેથી લેખિત સ્પષ્ટતા લો.",
+    "ans_mismatch_general": "**KFS** અને **Loan Agreement** બંને અપલોડ કરીને **બંને દસ્તાવેજો સરખાવો** પર ક્લિક કરો જેથી તરત ખબર પડે કે કોઈ આંકડો અલગ છે કે નહીં.",
+    "ans_tenure_with_values": "તમારો લોન સમયગાળો **{tenure} મહિના** છે. સમયગાળો વધારવાથી માસિક હપ્તો ઘટે છે, પણ કુલ વ્યાજ વધુ ચૂકવવું પડે છે. ઉપર કેલ્ક્યુલેટરમાં ફેરફાર કરીને જુઓ.",
+    "ans_tenure_general": "**લોન સમયગાળો (Tenure)** એટલે લોન ભરવાના કુલ મહિના. ઓછા સમયગાળામાં હપ્તો થોડો વધે છે પણ કુલ વ્યાજમાં મોટી બચત થાય છે.",
+    "ans_fallback": "મેં તમારો પ્રશ્ન વાંચ્યો. તમે **EMI**, **વ્યાજ દર**, **APR**, **ખાતામાં મળતી રકમ**, **પ્રોસેસિંગ ફી**, **વહેલી લોન બંધ કરવી**, **મોડા/બાઉન્સ દંડ**, અથવા **KFS અને કરાર વચ્ચેના તફાવત** વિશે પૂછી શકો છો."
+  }
+}

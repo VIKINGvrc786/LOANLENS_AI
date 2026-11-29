@@ -1,0 +1,346 @@
+{
+  "meta": {
+    "code": "as",
+    "name": "Assamese",
+    "native_name": "অসমীয়া"
+  },
+  "months": [
+    "জানুৱাৰী",
+    "ফেব্ৰুৱাৰী",
+    "মাৰ্চ",
+    "এপ্ৰিল",
+    "মে'",
+    "জুন",
+    "জুলাই",
+    "আগষ্ট",
+    "ছেপ্টেম্বৰ",
+    "অক্টোবৰ",
+    "নৱেম্বৰ",
+    "ডিচেম্বৰ"
+  ],
+  "ui": {
+    "page_title": "LoanLens AI",
+    "app_title": "LoanLens AI",
+    "tagline": "প্ৰতিটো তথ্য স্পষ্টকৈ চাওক। প্ৰতিটো চৰ্ত সহজে বুজক।",
+    "intro": "খেতিয়ক আৰু সাধাৰণ গ্ৰাহকৰ বাবে ঋণৰ নথিপত্ৰৰ চৰ্তাৱলী সহজ অসমীয়াত বুজাই দিয়া বিশ্বাসযোগ্য সহায়ক।",
+    "language_label": "ভাষা বাছনি কৰক",
+    "language_help": "সমগ্ৰ এপ, ব্যাখ্যা, প্ৰশ্ন-উত্তৰ আৰু ডাউনলোড কৰিব পৰা ৰিপৰ্ট আপোনাৰ পছন্দৰ ভাষাত চাওক।",
+    "sidebar_nav_title": "দ্ৰুত নেভিগেশ্বন",
+    "nav_upload": "1. নথিপত্ৰ আপলোড কৰক",
+    "nav_calculator": "2. কিস্তি (EMI) কেলকুলেটৰ",
+    "nav_verification": "3. নথি পৰীক্ষা",
+    "nav_explanation": "4. আপোনাৰ ঋণ বুজক",
+    "nav_qa": "5. ঋণ সম্পৰ্কে প্ৰশ্ন সোধক",
+    "nav_glossary": "6. বেংকৰ শব্দৰ সহজ গাইড",
+    "nav_report": "7. ঋণ ৰিপৰ্ট ডাউনলোড কৰক",
+    "section_upload_header": "1. ঋণৰ নথিপত্ৰ আপলোড কৰক",
+    "upload_kfs_label": "KFS (মূল তথ্য বিৱৰণী / Key Facts Statement) আপলোড কৰক",
+    "upload_agreement_label": "ঋণ চুক্তি (Loan Agreement) আপলোড কৰক",
+    "upload_instructions": "বেংকৰ পৰা পোৱা KFS আৰু Loan Agreement PDF ইয়াত আপলোড কৰক। আপোনাৰ কোনো সংখ্যা সলনি কৰা নহয়।",
+    "no_selectable_text_warning": "{filename} ত পঢ়িব পৰা লিখা পোৱা নগ'ল। এইখন স্কেন কৰা ছবি হ'ব পাৰে, যাৰ বাবে OCR প্ৰয়োজন।",
+    "pdf_processing_failed": "PDF পঢ়াত সমস্যা হৈছে: {error}",
+    "kfs_processed_success": "KFS সফলতাৰে পঢ়া হ'ল।",
+    "agreement_processed_success": "ঋণ চুক্তি (Loan Agreement) সফলতাৰে পঢ়া হ'ল।",
+    "view_extracted_kfs_text": "KFS ৰ পৰা পোৱা সম্পূৰ্ণ লিখা চাওক",
+    "view_extracted_kfs_fields": "KFS ৰ পৰা পোৱা মূল তথ্য চাওক",
+    "view_extracted_agreement_text": "চুক্তিৰ পৰা পোৱা সম্পূৰ্ণ লিখা চাওক",
+    "view_extracted_agreement_fields": "চুক্তিৰ পৰা পোৱা মূল তথ্য চাওক",
+    "no_text_found": "পঢ়িব পৰা লিখা পোৱা নগ'ল।",
+    "no_supported_kfs_fields": "KFS ত সমৰ্থিত ঋণৰ তথ্য পোৱা নগ'ল।",
+    "no_supported_agreement_fields": "ঋণ চুক্তিত সমৰ্থিত তথ্য পোৱা নগ'ল।",
+    "page_label": "পৃষ্ঠা {page}",
+    "page_unknown": "অজ্ঞাত",
+    "not_available": "উপলব্ধ নহয়",
+    "borrower_note_label": "আপোনাৰ ঋণৰ বিষয়ে টোকা লিখক (ঐচ্ছিক, নিজৰ ভাষাত)",
+    "borrower_note_placeholder": "উদাহৰণ: খেতি / ট্ৰেক্টৰ ঋণ — বেংকৰ মাচুল পৰীক্ষা কৰিব লাগে",
+    "borrower_note_help": "আপুনি নিজৰ ভাষাত মনত ৰাখিবলগীয়া কথা বা ঋণৰ উদ্দেশ্য লিখিব পাৰে। এইটো আপোনাৰ ৰিপৰ্টত যোগ হ'ব।",
+    "section_calculator_header": "2. বিত্তীয় কেলকুলেটৰ (EMI হিচাপ)",
+    "calculator_intro_kfs": "আপোনাৰ আচল ঋণৰ তথ্য KFS ৰ পৰা লোৱা হৈছে। তলত সংখ্যা সলনি কৰি আপোনাৰ মাহেকীয়া কিস্তি (EMI) কিমান সলনি হয় চাওক।",
+    "calculator_intro_manual": "ওপৰত KFS PDF আপলোড কৰক, বা তলত নিজে ঋণৰ তথ্য দিয়ক (অসমীয়া সংখ্যা যেনে ২৫০০০০ বা 500000-ও লিখিব পাৰে)।",
+    "manual_entry_toggle": "নিজে ঋণৰ তথ্য লিখক (যদি এতিয়া KFS PDF হাতত নাই)",
+    "manual_amount_label": "ঋণৰ পৰিমাণ (₹)",
+    "manual_rate_label": "বাৰ্ষিক সুতৰ হাৰ (%)",
+    "manual_tenure_label": "ঋণৰ ম্যাদ (মাহ)",
+    "manual_apply_help": "পৰামৰ্শ: আঞ্চলিক অংক (যেনে ৫০০০০ বা 50000) দিলেও সঠিকভাৱে কাম কৰিব।",
+    "manual_invalid_input": "অনুগ্ৰহ কৰি সঠিক ঋণৰ পৰিমাণ (0 তকৈ বেছি), সুতৰ হাৰ (0–100%), আৰু ম্যাদ (1–600 মাহ) দিয়ক।",
+    "original_loan_details": "আচল ঋণৰ বিৱৰণ (KFS অনুসৰি)",
+    "document_loan_amount": "নথিত থকা ঋণৰ পৰিমাণ",
+    "document_interest_rate": "নথিত থকা সুতৰ হাৰ",
+    "document_tenure": "নথিত থকা ম্যাদ",
+    "months_unit": "{value} মাহ",
+    "original_preserved_caption": "মূল নথিৰ সংখ্যাবোৰ সুকীয়াকৈ সুৰক্ষিত আছে; কেলকুলেটৰে সেইবোৰ সলনি নকৰে।",
+    "adjust_scenario_header": "বিকল্প হিচাপ পৰীক্ষা কৰক",
+    "reset_to_kfs_btn": "KFS ৰ আচল মান ঘূৰাই আনক",
+    "input_loan_amount": "ঋণৰ পৰিমাণ (₹)",
+    "input_interest_rate": "বাৰ্ষিক সুতৰ হাৰ (%)",
+    "input_tenure_months": "ঋণৰ ম্যাদ (মাহ)",
+    "updated_results_header": "আনুমানিক হিচাপৰ ফলাফল",
+    "estimated_monthly_emi": "আনুমানিক মাহেকীয়া কিস্তি (EMI)",
+    "estimated_total_repayment": "মুঠ পৰিশোধ কৰিবলগীয়া ধন",
+    "estimated_total_interest": "মুঠ আনুমানিক সুত",
+    "scenario_changed_info": "সলনি কৰা অনুমান: এইটো কেৱল আপোনাৰ পৰিকল্পনাৰ বাবে উদাহৰণহে, বেংকৰ সলনি হোৱা চৰ্ত নহয়।",
+    "scenario_matches_kfs_success": "কেলকুলেটৰৰ সংখ্যাবোৰ আপোনাৰ আচল KFS ৰ সৈতে সম্পূৰ্ণ মিলিছে।",
+    "formula_caption": "ই কমি অহা মূলধন (Reducing Balance) পদ্ধতিৰ মাহেকীয়া EMI সূত্ৰ ব্যৱহাৰ কৰে। ইয়াত বেংকৰ মাচুল, GST বা অন্য খৰচ ধৰা হোৱা নাই।",
+    "calculation_error": "হিচাপত ত্ৰুটি: {error}",
+    "unlock_calculator_info": "কেলকুলেটৰ চলাবলৈ ঋণৰ পৰিমাণ, সুতৰ হাৰ আৰু ম্যাদ থকা KFS আপলোড কৰক — বা ওপৰত নিজে তথ্য ভৰোৱা বিকল্পটো অন কৰক।",
+    "section_verification_header": "3. নথিপত্ৰ পৰীক্ষা",
+    "verify_btn": "আপলোড কৰা নথিপত্ৰ পৰীক্ষা কৰক",
+    "matching_fields_metric": "মিলা তথ্য",
+    "potential_mismatches_metric": "সম্ভাৱ্য অমিল",
+    "incomplete_fields_metric": "অসম্পূৰ্ণ তথ্য",
+    "verification_results_header": "পৰীক্ষাৰ ফলাফল",
+    "kfs_label": "KFS",
+    "agreement_label": "ঋণ চুক্তি (Agreement)",
+    "kfs_page_caption": "KFS পৃষ্ঠা {page}",
+    "agreement_page_caption": "চুক্তি পৃষ্ঠা {page}",
+    "potential_difference_currency": "সম্ভাৱ্য পাৰ্থক্য: ₹{amount}",
+    "potential_difference_percentage": "সম্ভাৱ্য পাৰ্থক্য: {value}%",
+    "potential_difference_months": "সম্ভাৱ্য পাৰ্থক্য: {value} মাহ",
+    "difference_not_calculated": "সঠিক পাৰ্থক্য হিচাপ কৰিব পৰা নগ'ল।",
+    "verification_disclaimer": "সম্ভাৱ্য অমিল দেখা মানেই প্ৰতাৰণা বা ভুলৰ প্ৰমাণ নহয়; এইটো বেংকক সুধি স্পষ্ট কৰি লোৱাৰ সংকেত। যিকোনো পাৰ্থক্য বেংকৰ পৰা লিখিতভাৱে নিশ্চিত কৰক।",
+    "upload_both_to_verify": "দুয়োখন মিলাই চাবলৈ KFS আৰু Loan Agreement দুয়োখনেই আপলোড কৰক।",
+    "upload_to_begin_verification": "পৰীক্ষা আৰম্ভ কৰিবলৈ ওপৰত KFS আৰু Loan Agreement আপলোড কৰক।",
+    "section_explanation_header": "4. সহজ অসমীয়াত আপোনাৰ ঋণ বুজক",
+    "loan_explanation_subheader": "সহজ ভাষাত ঋণৰ সাৰাংশ",
+    "lender_questions_subheader": "বেংক বা ঋণদাতাক সুধিবলগীয়া প্ৰশ্ন",
+    "explanation_disclaimer": "এই ব্যাখ্যাবোৰ আপোনাৰ নথিৰ সংখ্যাৰ পৰা নিৰ্দিষ্ট নিয়মেৰে তৈয়াৰ কৰা হৈছে। এইটো আইনী বা বিত্তীয় পৰামৰ্শ নহয়।",
+    "unlock_explanation_info": "সহজ ব্যাখ্যা চাবলৈ দুয়োখন নথি আপলোড কৰি 'আপলোড কৰা নথিপত্ৰ পৰীক্ষা কৰক' বুটামত ক্লিক কৰক।",
+    "section_qa_header": "5. আপোনাৰ ভাষাত প্ৰশ্ন সোধক",
+    "section_glossary_header": "6. বেংকিং শব্দৰ সহজ গাইড",
+    "glossary_intro": "বেংকৰ কাগজত KFS, APR আৰু EMI ৰ দৰে ইংৰাজী শব্দ থাকে। সহজ ভাষাত এইবোৰৰ অৰ্থ জানক:",
+    "section_report_header": "7. ঋণ স্পষ্টতা ৰিপৰ্ট ডাউনলোড কৰক",
+    "report_ready_text": "আপোনাৰ ঋণৰ সাৰাংশ, EMI হিচাপ, নথি পৰীক্ষা আৰু বেংকক সুধিবলগীয়া প্ৰশ্ন আপোনাৰ নিৰ্বাচিত ভাষাত সাজু।",
+    "download_pdf_btn": "PDF ৰিপৰ্ট ডাউনলোড কৰক",
+    "download_md_btn": "Markdown ৰিপৰ্ট ডাউনলোড কৰক",
+    "unlock_report_info": "ৰিপৰ্ট তৈয়াৰ কৰিবলৈ দুয়োখন নথি আপলোড কৰি পৰীক্ষা সম্পূৰ্ণ কৰক (বা কেলকুলেটৰ চলাওক)।",
+    "footer_text": "LoanLens AI | খেতিয়ক আৰু গ্ৰাহকৰ বাবে বহুভাষিক ঋণ সহায়ক | কেৱল তথ্যৰ বাবে।",
+    "privacy_note_caption": "আপোনাৰ নথিপত্ৰ কেৱল এই ছেছনৰ মেম'ৰীতহে পৰীক্ষা কৰা হয়। চূড়ান্ত চৰ্ত সদায় বেংকৰ সৈতে নিশ্চিত কৰক।"
+  },
+  "status": {
+    "MATCH": "মিলিছে",
+    "POTENTIAL_MISMATCH": "সম্ভাৱ্য অমিল",
+    "INCOMPLETE": "অসম্পূৰ্ণ",
+    "MATCH_message": "দুয়োখন নথিতে একে মান আছে।",
+    "POTENTIAL_MISMATCH_message": "KFS আৰু চুক্তিৰ মান বেলেগ বেলেগ দেখা গৈছে। কোনটো প্ৰযোজ্য হ'ব বেংকক সুধি লিখিতভাৱে লওক।",
+    "INCOMPLETE_message": "এখন বা দুয়োখন নথিৰ পৰা এই তথ্য স্পষ্টকৈ পোৱা নগ'ল। মূল কাগজ নিজে চাওক।",
+    "INCOMPLETE_compare_error": "দুয়োখন নথিৰ মান নিৰ্ভৰযোগ্যভাৱে তুলনা কৰিব পৰা নগ'ল। মূল লিখা চাওক।",
+    "interest_type_fixed": "স্থিৰ হাৰ / Fixed (সম্পূৰ্ণ ম্যাদত সলনি নহয়)",
+    "interest_type_floating": "সলনি হোৱা হাৰ / Floating (বজাৰৰ হাৰ অনুসৰি বাঢ়িব বা কমিব পাৰে)"
+  },
+  "fields": {
+    "loan_amount": {
+      "label": "অনুমোদিত ঋণৰ পৰিমাণ (Loan Amount)",
+      "explain": "কোনো মাচুল কটাৰ আগতে বেংকে আপোনাৰ বাবে অনুমোদন জনোৱা মুঠ ঋণ।"
+    },
+    "net_disbursed_amount": {
+      "label": "হাতত পোৱা ধন (Net Disbursed Amount)",
+      "explain": "প্ৰচেছিং ফি, বীমা বা ষ্টাম্প ডিউটি কটাৰ পিছত আপোনাৰ বেংক একাউণ্টত আচলতে জমা হোৱা টকা।"
+    },
+    "interest_rate": {
+      "label": "বাৰ্ষিক সুতৰ হাৰ (Annual Interest Rate)",
+      "explain": "বাকী থকা ঋণৰ ওপৰত প্ৰতি বছৰে লগা সুতৰ শতাংশ।"
+    },
+    "apr": {
+      "label": "APR (প্ৰকৃত বাৰ্ষিক খৰচৰ হাৰ / Annual Percentage Rate)",
+      "explain": "সুত আৰু প্ৰচেছিং ফিৰ দৰে বাধ্যতামূলক মাচুল মিলাই ঋণৰ আচল বাৰ্ষিক খৰচ।"
+    },
+    "interest_type": {
+      "label": "সুতৰ হাৰৰ ধৰণ (Fixed / Floating)",
+      "explain": "সুতৰ হাৰ একে থাকিব (Fixed) নে পাছত সলনি হ'ব পাৰে (Floating)।"
+    },
+    "tenure_months": {
+      "label": "ঋণৰ ম্যাদ (Tenure)",
+      "explain": "সম্পূৰ্ণ ঋণ পৰিশোধ কৰিবলগীয়া মুঠ মাহ।"
+    },
+    "emi": {
+      "label": "মাহেকীয়া কিস্তি (EMI)",
+      "explain": "ঋণ শেষ নোহোৱালৈকে প্ৰতি মাহে দিবলগীয়া নিৰ্দিষ্ট টকা।"
+    },
+    "processing_fee": {
+      "label": "প্ৰচেছিং ফি (₹)",
+      "explain": "ঋণৰ ফাইল তৈয়াৰ আৰু অনুমোদনৰ বাবে বেংকে এবাৰ লোৱা মাচুল।"
+    },
+    "processing_fee_percentage": {
+      "label": "প্ৰচেছিং ফি (%)",
+      "explain": "মুঠ ঋণৰ শতাংশ হিচাপে লোৱা প্ৰচেছিং মাচুল।"
+    },
+    "insurance_premium": {
+      "label": "বীমা প্ৰিমিয়াম (Insurance Premium)",
+      "explain": "ঋণৰ সৈতে যোগ কৰা বীমাৰ খৰচ। এইটো বাধ্যতামূলক নে ঐচ্ছিক বেংকক সুধক।"
+    },
+    "stamp_duty": {
+      "label": "ষ্টাম্প ডিউটি (Stamp Duty)",
+      "explain": "আইনী ঋণ চুক্তি তৈয়াৰ কৰোঁতে দিবলগীয়া চৰকাৰী কৰ।"
+    },
+    "documentation_fee": {
+      "label": "নথিপত্ৰ মাচুল (Documentation Fee)",
+      "explain": "কাগজপত্ৰ পৰীক্ষা আৰু কাম-কাজৰ বাবে বেংকে লোৱা মাচুল।"
+    },
+    "foreclosure_charge": {
+      "label": "সময়ৰ আগতে ঋণ বন্ধ মাচুল (Foreclosure Charge)",
+      "explain": "ম্যাদ শেষ হোৱাৰ আগতে গোটেই ঋণ একেলগে শোধ কৰি বন্ধ কৰিলে লগা মাচুল।"
+    },
+    "foreclosure_charge_percentage": {
+      "label": "সময়ৰ আগতে ঋণ বন্ধ মাচুল (%)",
+      "explain": "সময়ৰ আগতে সম্পূৰ্ণ ঋণ শোধ কৰিলে শতাংশ হিচাপে লগা জৰিমনা।"
+    },
+    "prepayment_charge": {
+      "label": "আগতিয়া আংশিক পৰিশোধ মাচুল (Prepayment Charge)",
+      "explain": "নিয়মীয়া কিস্তিৰ বাহিৰে মাজতে অতিৰিক্ত টকা জমা দি ঋণ কমালে লগা মাচুল।"
+    },
+    "prepayment_charge_percentage": {
+      "label": "আগতিয়া আংশিক পৰিশোধ মাচুল (%)",
+      "explain": "সময়ৰ আগতে অতিৰিক্ত ধন জমা কৰিলে শতাংশ হিচাপে লগা মাচুল।"
+    },
+    "penal_charge": {
+      "label": "দণ্ডমূলক মাচুল (Penal Charge)",
+      "explain": "কিস্তি বাদ পৰিলে বা ঋণৰ চৰ্ত ভংগ কৰিলে লগা অতিৰিক্ত জৰিমনা।"
+    },
+    "penal_charge_percentage": {
+      "label": "দণ্ডমূলক মাচুল (%)",
+      "explain": "বকেয়া ধনৰ ওপৰত শতাংশ হিচাপে লগা জৰিমনা।"
+    },
+    "late_payment_fee": {
+      "label": "পলমকৈ পৰিশোধ মাচুল (Late Payment Fee)",
+      "explain": "নিৰ্দিষ্ট তাৰিখৰ পিছত EMI দিলে লগা জৰিমনা।"
+    },
+    "late_payment_fee_percentage": {
+      "label": "পলমকৈ পৰিশোধ মাচুল (%)",
+      "explain": "পলমকৈ দিয়া EMI ৰ ওপৰত শতাংশ জৰিমনা।"
+    },
+    "bounce_charge": {
+      "label": "চেক / NACH বাউন্স মাচুল (Bounce Charge)",
+      "explain": "অটো-ডেবিট (NACH) তাৰিখত একাউণ্টত পৰ্যাপ্ত টকা নাথাকিলে লগা জৰিমনা।"
+    }
+  },
+  "explanations": {
+    "summary_compared": "LoanLens AI এ আপোনাৰ KFS আৰু ঋণ চুক্তিৰ {count}টা মূল বিষয় তুলনা কৰিছে।",
+    "summary_matches": "{count}টা বিষয় KFS আৰু ঋণ চুক্তিত মিলিছে।",
+    "summary_mismatches": "{count}টা বিষয়ত সম্ভাৱ্য অমিল পোৱা গৈছে। চহী কৰাৰ আগতে বেংকৰ পৰা লিখিত ব্যাখ্যা লওক।",
+    "summary_incomplete": "{count}টা বিষয়ত এখন বা দুয়োখন নথিৰ পৰা তথ্য অসম্পূৰ্ণ হৈ আছে।",
+    "summary_all_match": "পৰীক্ষা কৰা সকলো সমৰ্থিত বিষয় দুয়োখন নথিতে মিলিছে।",
+    "summary_mismatch_detail": "{field}: KFS ত {kfs_value} আছে, আনহাতে চুক্তিত {agreement_value} আছে।",
+    "summary_emi": "বাছনি কৰা হিচাপ অনুসৰি আপোনাৰ আনুমানিক মাহেকীয়া কিস্তি (EMI) প্ৰতি মাহে {emi}।",
+    "summary_total_repayment": "গোটেই ম্যাদত মুঠ আনুমানিক পৰিশোধ (মূল + সুত) {total_repayment} হ'ব।",
+    "summary_total_interest": "ইয়াত মুঠ আনুমানিক সুত {total_interest} অন্তৰ্ভুক্ত আছে।",
+    "question_mismatch": "মোৰ KFS ত {field} বাবদ {kfs_value} লিখা আছে, কিন্তু ঋণ চুক্তিত {agreement_value} আছে। মোৰ ঋণত কোনটো চূড়ান্ত? অনুগ্ৰহ কৰি লিখিতভাৱে জনাওক।",
+    "question_incomplete": "অনুগ্ৰহ কৰি মোৰ ঋণত {field} ৰ চূড়ান্ত মান কি সেয়া স্পষ্টকৈ কওক আৰু KFS ও চুক্তিত ক'ত লিখা আছে দেখুৱাওক?",
+    "question_default": "অনুগ্ৰহ কৰি লিখিতভাৱে নিশ্চিত কৰক যে KFS আৰু ঋণ চুক্তিৰ সকলো চৰ্ত একে আৰু এইবোৰেই চূড়ান্ত চৰ্ত।",
+    "overall_message": "LoanLens AI এ আপোনাক সহজ ভাষাত ঋণৰ কাগজ বুজাত সহায় কৰে। অমিল দেখা মানেই প্ৰতাৰণাৰ প্ৰমাণ নহয়—এইটো বেংকক সুধি স্পষ্ট হোৱাৰ সূচনা। চহী কৰাৰ আগতে বেংকৰ সৈতে পোনপটীয়াকৈ নিশ্চিত হওক।"
+  },
+  "report": {
+    "title": "LoanLens AI — ঋণ স্পষ্টতা ৰিপৰ্ট",
+    "generated": "তৈয়াৰ কৰা সময়",
+    "language": "ৰিপৰ্টৰ ভাষা",
+    "report_type": "গ্ৰাহক ঋণ স্পষ্টতা ৰিপৰ্ট",
+    "borrower_note_title": "ঋণগ্ৰহীতাৰ টোকা",
+    "intro": "এই ৰিপৰ্টে কোনো মূল সংখ্যা সলনি নকৰাকৈ আপোনাৰ ঋণৰ নথিপত্ৰবোৰ সহজ ভাষাত বুজায়।",
+    "section_overview": "1. ঋণৰ সাৰাংশ (আচল KFS অনুসৰি)",
+    "loan_amount": "অনুমোদিত ঋণৰ পৰিমাণ",
+    "interest_rate": "বাৰ্ষিক সুতৰ হাৰ",
+    "tenure": "ঋণৰ ম্যাদ",
+    "estimated_emi": "আনুমানিক মাহেকীয়া কিস্তি (EMI)",
+    "section_scenario": "2. বিত্তীয় হিচাপ (কেলকুলেটৰ)",
+    "principal": "মূল ধন",
+    "scenario_emi": "আনুমানিক মাহেকীয়া কিস্তি (EMI)",
+    "total_repayment": "মুঠ আনুমানিক পৰিশোধ",
+    "total_interest": "মুঠ আনুমানিক সুত",
+    "assumption_1": "হিচাপৰ নিয়ম: স্থিৰ বাৰ্ষিক সুতৰ হাৰ আৰু কমি অহা মূলধন (Reducing Balance) মাহেকীয়া পদ্ধতি।",
+    "assumption_2": "মূলধনত যোগ নহ'লে বেংকৰ মাচুল, GST/কৰ আৰু বীমা খৰচ ইয়াত সুকীয়াকৈ ধৰা নহয়।",
+    "section_verification": "3. নথি পৰীক্ষা (KFS বনাম চুক্তি)",
+    "col_field": "ঋণৰ বিষয়",
+    "col_status": "অৱস্থা",
+    "col_kfs": "KFS মান",
+    "col_agreement": "চুক্তিৰ মান",
+    "col_pages": "পৃষ্ঠা (KFS / চুক্তি)",
+    "status_label": "অৱস্থা",
+    "kfs_value_label": "KFS মান",
+    "kfs_page_label": "KFS পৃষ্ঠা নম্বৰ",
+    "agreement_value_label": "চুক্তিৰ মান",
+    "agreement_page_label": "চুক্তি পৃষ্ঠা নম্বৰ",
+    "finding_label": "পৰ্যবেক্ষণ",
+    "section_explanation": "4. সহজ ভাষাত ঋণৰ ব্যাখ্যা",
+    "section_questions": "5. বেংক / ঋণদাতাক সুধিবলগীয়া প্ৰশ্ন",
+    "section_glossary": "6. গুৰুত্বপূৰ্ণ বেংকিং শব্দৰ সহজ অৰ্থ",
+    "section_clarification": "7. গুৰুত্বপূৰ্ণ স্পষ্টীকৰণ",
+    "section_limitations": "8. সীমাবদ্ধতা আৰু সতৰ্কবাণী",
+    "limitation_1": "এই ৰিপৰ্ট কেৱল গ্ৰাহকৰ বুজা আৰু প্ৰস্তুতিৰ বাবে।",
+    "limitation_2": "তথ্য উলিওৱাৰ সঠিকতা PDF ৰ স্পষ্টতাৰ ওপৰত নিৰ্ভৰ কৰে।",
+    "limitation_3": "কেৱল সমৰ্থিত মূল ঋণৰ তথ্যহে স্বয়ংক্ৰিয়ভাৱে তুলনা কৰা হয়।",
+    "limitation_4": "সম্ভাৱ্য অমিল প্ৰতাৰণা বা বেআইনী কামৰ প্ৰমাণ নহয়।",
+    "limitation_5": "এই ৰিপৰ্টে কোনো ঋণ অনুমোদন, বাতিল বা সলনি নকৰে।",
+    "limitation_6": "এইটো বেংকৰ চৰকাৰী নথিৰ বিকল্প নহয়।",
+    "limitation_7": "এইটো পেছাদাৰী আইনী বা বিত্তীয় পৰামৰ্শ নহয়।",
+    "pdf_filename": "LoanLens_Clarity_Report_{lang}.pdf",
+    "md_filename": "LoanLens_Clarity_Report_{lang}.md"
+  },
+  "glossary": {
+    "KFS": {
+      "term": "KFS (Key Facts Statement — মূল তথ্য বিৱৰণী)",
+      "meaning": "RBI ৰ নিয়ম অনুসৰি ঋণত চহী কৰাৰ আগতে বেংকে দিবলগীয়া চমু সাৰাংশ পত্ৰ, য'ত ঋণৰ পৰিমাণ, সুত, APR, মাচুল আৰু EMI স্পষ্টকৈ লিখা থাকে।"
+    },
+    "loan_amount": {
+      "term": "অনুমোদিত ঋণ (Sanctioned Principal)",
+      "meaning": "কাগজত অনুমোদিত মুঠ ঋণ। মনত ৰাখিব: মাচুল বা বীমা আগতে কাটি ল'লে হাতত পোৱা টকা (Net Disbursed Amount) কম হ'ব পাৰে, কিন্তু সুত গোটেই টকাৰ ওপৰত লাগে।"
+    },
+    "interest_rate_vs_apr": {
+      "term": "সুতৰ হাৰ বনাম APR (Annual Percentage Rate)",
+      "meaning": "সুতৰ হাৰে কেৱল সুত দেখুৱায়; আনহাতে APR ত সুতৰ লগতে প্ৰচেছিং ফিৰ দৰে বাধ্যতামূলক মাচুলো যোগ থাকে—গতিকে APR এ প্ৰকৃত বাৰ্ষিক খৰচ দেখুৱায়।"
+    },
+    "emi": {
+      "term": "EMI (সমান মাহেকীয়া কিস্তি)",
+      "meaning": "প্ৰতি মাহে দিবলগীয়া নিৰ্দিষ্ট টকা। আৰম্ভণিৰ মাহবোৰত সুতৰ ভাগ বেছি আৰু পাছৰ মাহবোৰত মূলধন বেছি কমে।"
+    },
+    "reducing_balance": {
+      "term": "কমি অহা মূলধন পদ্ধতি (Reducing Balance)",
+      "meaning": "প্ৰতিটো কিস্তিৰ পিছত যিমান মূলধন বাকী থাকে, সুত কেৱল সেই বাকী থকা টকাৰ ওপৰতহে গণনা কৰা হয়।"
+    },
+    "fixed_vs_floating": {
+      "term": "Fixed (স্থিৰ) বনাম Floating (সলনি হোৱা) সুতৰ হাৰ",
+      "meaning": "Fixed হাৰত EMI একে থাকে। Floating হাৰত বজাৰ বা RBI ৰ হাৰ অনুসৰি EMI বা ম্যাদ সলনি হ'ব পাৰে।"
+    },
+    "foreclosure_prepayment": {
+      "term": "Foreclosure আৰু Prepayment মাচুল",
+      "meaning": "সময়ৰ আগতে অতিৰিক্ত টকা দি ঋণ কমোৱা (Prepayment) বা গোটেই ঋণ আগতীয়াকৈ বন্ধ কৰা (Foreclosure) ৰ বাবে লগা মাচুল।"
+    },
+    "penal_bounce": {
+      "term": "জৰিমনা (Penal) আৰু NACH/চেক বাউন্স মাচুল",
+      "meaning": "কিস্তি পলমকৈ দিলে বা অটো-ডেবিট (NACH) তাৰিখত একাউণ্টত পৰ্যাপ্ত টকা নাথাকিলে লগা জৰিমনা।"
+    }
+  },
+  "qa": {
+    "intro": "আপোনাৰ ভাষাত যিকোনো প্ৰশ্ন লিখক (বা তলৰ দ্ৰুত প্ৰশ্নবোৰত ক্লিক কৰক) আৰু আপোনাৰ ঋণ সহজে বুজক।",
+    "input_label": "আপোনাৰ ঋণ সম্পৰ্কে প্ৰশ্ন সোধক",
+    "input_placeholder": "উদাহৰণ: মোৰ মাহেকীয়া EMI কিমান? APR সুতৰ হাৰতকৈ বেছি কিয়?",
+    "ask_button": "উত্তৰ চাওক",
+    "quick_questions_label": "তাৎক্ষণিকভাৱে সুধিব পৰা প্ৰশ্ন:",
+    "quick_q_emi": "মোৰ মাহেকীয়া কিস্তি (EMI) আৰু মুঠ সুত কিমান?",
+    "quick_q_apr": "APR কি আৰু এইটো কিয় গুৰুত্বপূৰ্ণ?",
+    "quick_q_disbursed": "হাতত পোৱা টকা ঋণৰ পৰিমাণতকৈ কম কিয়?",
+    "quick_q_mismatch": "মোৰ KFS আৰু ঋণ চুক্তি মিলিছে নেকি?",
+    "quick_q_early": "মই সময়ৰ আগতে ঋণ বন্ধ কৰিব পাৰিম নেকি?",
+    "quick_q_late": "কিস্তি পলম হ'লে বা একাউণ্টত টকা নাথাকিলে কি হ'ব?",
+    "answer_header": "সহজ উত্তৰ",
+    "no_question_warning": "অনুগ্ৰহ কৰি ওপৰত প্ৰশ্ন লিখক বা তলৰ কোনো দ্ৰুত প্ৰশ্নত ক্লিক কৰক।",
+    "no_docs_note": "পৰামৰ্শ: আপোনাৰ সঠিক সংখ্যা চাবলৈ KFS/চুক্তি আপলোড কৰক বা কেলকুলেটৰত মান ভৰাওক।",
+    "ans_emi_with_values": "আপোনাৰ আনুমানিক মাহেকীয়া কিস্তি (**EMI**) প্ৰতি মাহে **{emi}** (**{principal}** টকাত **{rate}%** বাৰ্ষিক সুতেৰে **{tenure} মাহৰ** বাবে)। মুঠ পৰিশোধ **{total_repayment}** হ'ব, যাৰ ভিতৰত **{total_interest}** সুত।",
+    "ans_emi_general": "**EMI** হৈছে ঋণ শেষ নোহোৱালৈকে প্ৰতি মাহে দিবলগীয়া নিৰ্দিষ্ট টকা। আপোনাৰ সঠিক EMI চাবলৈ KFS আপলোড কৰক বা কেলকুলেটৰত তথ্য দিয়ক।",
+    "ans_apr_with_values": "আপোনাৰ বাৰ্ষিক সুতৰ হাৰ **{rate}%**, আনহাতে **APR** **{apr}%**। সুতৰ লগতে প্ৰচেছিং ফিৰ দৰে বাধ্যতামূলক মাচুল যোগ হোৱা বাবে APR বেছি হয়।",
+    "ans_apr_general": "**APR (Annual Percentage Rate)** সুত আৰু বাধ্যতামূলক মাচুল মিলাই ঋণৰ প্ৰকৃত বাৰ্ষিক খৰচ দেখুৱায়।",
+    "ans_interest_with_values": "আপোনাৰ বাৰ্ষিক সুতৰ হাৰ **{rate}%** ({interest_type})। বৰ্তমান হিচাপত মুঠ আনুমানিক সুত **{total_interest}**। এইটো Fixed নে Floating বেংকৰ পৰা নিশ্চিত কৰক।",
+    "ans_interest_general": "সুত হৈছে ঋণ লোৱাৰ বাবে বেংকক দিয়া বাৰ্ষিক খৰচ। কমি অহা মূলধন পদ্ধতিমতে কেৱল বাকী থকা মূলধনৰ ওপৰতহে সুত লাগে।",
+    "ans_disbursed_with_values": "আপোনাৰ অনুমোদিত ঋণ **{loan_amount}**, কিন্তু একাউণ্টত পোৱা ধন (**Net Disbursed Amount**) **{net_disbursed}**। প্ৰচেছিং ফি ({processing_fee}), বীমা বা ষ্টাম্প ডিউটি আগতেই কটা হ'ব পাৰে।",
+    "ans_disbursed_general": "প্ৰচেছিং ফি, ষ্টাম্প ডিউটি বা বীমা প্ৰিমিয়াম আৰম্ভণিতে কটা বাবে হাতত পোৱা টকা (**Net Disbursed Amount**) অনুমোদিত ঋণতকৈ অলপ কম হ'ব পাৰে।",
+    "ans_fees_with_values": "নথিত পোৱা মাচুল — প্ৰচেছিং ফি: **{processing_fee}** ({processing_fee_pct}%), বীমা: **{insurance}**, ষ্টাম্প ডিউটি: **{stamp_duty}**, নথিপত্ৰ মাচুল: **{doc_fee}**। ইয়াৰে কোনটো বাধ্যতামূলক বেংকক সুধক।",
+    "ans_fees_general": "ঋণত প্ৰচেছিং ফি, ষ্টাম্প ডিউটি, নথিপত্ৰ মাচুল আৰু বীমাৰ দৰে এবাৰৰ খৰচ থাকিব পাৰে। এইবোৰ KFS ত স্পষ্টকৈ লিখা থাকিব লাগে।",
+    "ans_early_with_values": "আপোনাৰ নথি অনুসৰি — সময়ৰ আগতে গোটেই ঋণ বন্ধ মাচুল (**Foreclosure**): **{foreclosure}** ({foreclosure_pct}%); আগতিয়া আংশিক পৰিশোধ মাচুল (**Prepayment**): **{prepayment}** ({prepayment_pct}%)। আগতীয়াকৈ শোধ কৰাৰ আগতে বেংকৰ পৰা লিখিত নিশ্চিতি লওক।",
+    "ans_early_general": "**Foreclosure** মানে সময়ৰ আগতে গোটেই ঋণ বন্ধ কৰা আৰু **Prepayment** মানে মাজতে অতিৰিক্ত টকা দিয়া। বহু Floating ঋণত জৰিমনা নাথাকে; বেংকত খাটাং কৰক।",
+    "ans_late_with_values": "আপোনাৰ নথি অনুসৰি — পলম মাচুল: **{late_fee}** ({late_fee_pct}%); দণ্ডমূলক মাচুল: **{penal}** ({penal_pct}%); **NACH/চেক বাউন্স মাচুল**: **{bounce}**। জৰিমনা এৰাবলৈ EMI তাৰিখৰ ১–২ দিন আগতে একাউণ্টত পৰ্যাপ্ত টকা ৰাখক।",
+    "ans_late_general": "EMI পলম হ'লে বা অটো-ডেবিট (**NACH**) তাৰিখত একাউণ্টত টকা নাথাকিলে বেংকে জৰিমনা লয় আৰু ক্ৰেডিট স্ক'ৰো কমে।",
+    "ans_mismatch_with_values": "পৰীক্ষা কৰা **{total}**টা বিষয়ৰ ভিতৰত **{matches}**টা মিলিছে, **{mismatches}**টাত সম্ভাৱ্য অমিল আছে আৰু **{incomplete}**টা অসম্পূৰ্ণ। {mismatch_list} চহী কৰাৰ আগতে বেংকৰ পৰা লিখিত ব্যাখ্যা লওক।",
+    "ans_mismatch_general": "**KFS** আৰু **Loan Agreement** দুয়োখন আপলোড কৰি **আপলোড কৰা নথিপত্ৰ পৰীক্ষা কৰক** বুটাম দবালে সকলো সংখ্যা মিলিছে নে নাই দেখিব।",
+    "ans_tenure_with_values": "আপোনাৰ ঋণৰ ম্যাদ **{tenure} মাহ**। ম্যাদ বঢ়ালে মাহেকীয়া EMI কমে, কিন্তু মুঠ সুত বেছি দিবলগীয়া হয়। ওপৰত কেলকুলেটৰত সলনি কৰি চাওক।",
+    "ans_tenure_general": "**ঋণৰ ম্যাদ (Tenure)** মানে ঋণ শোধ কৰিবলগীয়া মুঠ মাহ। কম ম্যাদত EMI অলপ বেছি হ'লেও মুঠ সুতত ডাঙৰ ৰাহি হয়।",
+    "ans_fallback": "মই আপোনাৰ প্ৰশ্নটো পঢ়িলোঁ। আপুনি **EMI**, **সুতৰ হাৰ**, **APR**, **হাতত পোৱা ধন**, **প্ৰচেছিং ফি**, **আগতীয়াকৈ ঋণ বন্ধ কৰা**, **পলম/বাউন্স জৰিমনা**, বা **KFS আৰু চুক্তিৰ পাৰ্থক্য** সম্পৰ্কে সুধিব পাৰে।"
+  }
+}

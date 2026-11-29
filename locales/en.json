@@ -1,0 +1,346 @@
+{
+  "meta": {
+    "code": "en",
+    "name": "English",
+    "native_name": "English"
+  },
+  "months": [
+    "January",
+    "February",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "September",
+    "October",
+    "November",
+    "December"
+  ],
+  "ui": {
+    "page_title": "LoanLens AI",
+    "app_title": "LoanLens AI",
+    "tagline": "See every detail. Understand every commitment.",
+    "intro": "An AI-powered loan understanding and verification companion that explains your loan terms in plain, farmer-friendly language.",
+    "language_label": "Choose Language",
+    "language_help": "Switch the app, explanations, Q&A, and downloadable reports to your preferred language.",
+    "sidebar_nav_title": "Quick Navigation",
+    "nav_upload": "1. Upload Documents",
+    "nav_calculator": "2. EMI & Repayment Calculator",
+    "nav_verification": "3. Document Verification",
+    "nav_explanation": "4. Understand Your Loan",
+    "nav_qa": "5. Ask Loan Questions",
+    "nav_glossary": "6. Banking Terms Guide",
+    "nav_report": "7. Download Loan Report",
+    "section_upload_header": "1. Upload Loan Documents",
+    "upload_kfs_label": "Upload Key Facts Statement (KFS)",
+    "upload_agreement_label": "Upload Loan Agreement",
+    "upload_instructions": "Upload your bank's Key Facts Statement (KFS — the short summary sheet) and your Loan Agreement PDF. Your numbers are never changed.",
+    "no_selectable_text_warning": "No selectable text found in {filename}. This PDF may be a scanned image and require OCR.",
+    "pdf_processing_failed": "Could not read the PDF file: {error}",
+    "kfs_processed_success": "KFS processed successfully.",
+    "agreement_processed_success": "Loan Agreement processed successfully.",
+    "view_extracted_kfs_text": "View extracted KFS text",
+    "view_extracted_kfs_fields": "View extracted KFS fields",
+    "view_extracted_agreement_text": "View extracted Agreement text",
+    "view_extracted_agreement_fields": "View extracted Agreement fields",
+    "no_text_found": "No selectable text found.",
+    "no_supported_kfs_fields": "No supported loan fields were found in the KFS.",
+    "no_supported_agreement_fields": "No supported loan fields were found in the Loan Agreement.",
+    "page_label": "Page {page}",
+    "page_unknown": "Unknown",
+    "not_available": "Not available",
+    "borrower_note_label": "Optional note about your loan (in your language)",
+    "borrower_note_placeholder": "Example: Tractor / crop loan for Kharif season — compare bank charges",
+    "borrower_note_help": "You can type your own reminder or loan purpose in your preferred script. It is saved only in your session and included in your report.",
+    "section_calculator_header": "2. Financial Calculator",
+    "calculator_intro_kfs": "Your original loan information is taken from the KFS. You can adjust the numbers below to see how your monthly payment changes.",
+    "calculator_intro_manual": "Upload a KFS PDF above, or enter your loan details manually below (you can even type regional digits like २५०००० or 500000).",
+    "manual_entry_toggle": "Enter loan details manually (if you don't have a KFS PDF handy)",
+    "manual_amount_label": "Loan Amount (₹)",
+    "manual_rate_label": "Annual Interest Rate (%)",
+    "manual_tenure_label": "Loan Tenure (Months)",
+    "manual_apply_help": "Tip: Regional digits (for example ५०००० or ૫૦૦૦૦) are supported in text entry.",
+    "manual_invalid_input": "Please enter valid positive numbers for loan amount, interest rate (0–100%), and tenure (1–600 months).",
+    "original_loan_details": "Original Loan Details (From KFS)",
+    "document_loan_amount": "Document Loan Amount",
+    "document_interest_rate": "Document Interest Rate",
+    "document_tenure": "Document Tenure",
+    "months_unit": "{value} months",
+    "original_preserved_caption": "Original document numbers are preserved separately and never changed by the calculator.",
+    "adjust_scenario_header": "Adjust Your Loan Scenario",
+    "reset_to_kfs_btn": "Reset values to KFS",
+    "input_loan_amount": "Loan Amount (₹)",
+    "input_interest_rate": "Annual Interest Rate (%)",
+    "input_tenure_months": "Loan Tenure (Months)",
+    "updated_results_header": "Updated Financial Results",
+    "estimated_monthly_emi": "Estimated Monthly EMI",
+    "estimated_total_repayment": "Estimated Total Repayment",
+    "estimated_total_interest": "Estimated Total Interest",
+    "scenario_changed_info": "Adjusted scenario: these are sample calculations to help you plan, not changed bank terms.",
+    "scenario_matches_kfs_success": "Calculator values match the original KFS.",
+    "formula_caption": "Uses a fixed-rate monthly reducing-balance EMI formula. Bank fees, taxes, and other charges are not included in this EMI.",
+    "calculation_error": "Financial calculation error: {error}",
+    "unlock_calculator_info": "Upload a readable KFS containing loan amount, interest rate, and tenure — or switch on manual entry above — to use the calculator.",
+    "section_verification_header": "3. Document Verification",
+    "verify_btn": "Verify Uploaded Documents",
+    "matching_fields_metric": "Matching Fields",
+    "potential_mismatches_metric": "Potential Mismatches",
+    "incomplete_fields_metric": "Incomplete Fields",
+    "verification_results_header": "Verification Results",
+    "kfs_label": "KFS",
+    "agreement_label": "Agreement",
+    "kfs_page_caption": "KFS page {page}",
+    "agreement_page_caption": "Agreement page {page}",
+    "potential_difference_currency": "Potential difference: ₹{amount}",
+    "potential_difference_percentage": "Potential difference: {value}%",
+    "potential_difference_months": "Potential difference: {value} months",
+    "difference_not_calculated": "The exact difference could not be calculated.",
+    "verification_disclaimer": "A potential mismatch is a signal to double-check, not proof of cheating or mistake. Always confirm differences in writing with your bank or lender.",
+    "upload_both_to_verify": "Upload both KFS and Loan Agreement to compare them side by side.",
+    "upload_to_begin_verification": "Upload a KFS and a Loan Agreement above to begin verification.",
+    "section_explanation_header": "4. Understand Your Loan",
+    "loan_explanation_subheader": "Plain-Language Loan Summary",
+    "lender_questions_subheader": "Questions You Can Ask Your Bank / Lender",
+    "explanation_disclaimer": "Explanations are generated offline using fixed rules from your document numbers. They are informational and not legal or financial advice.",
+    "unlock_explanation_info": "Upload both documents and click 'Verify Uploaded Documents' to unlock your plain-language explanation.",
+    "section_qa_header": "5. Ask Questions in Your Language",
+    "section_glossary_header": "6. Simple Guide to Banking Terms",
+    "glossary_intro": "Banks use English terms like KFS, APR, and EMI. Here is what each term means in simple everyday words:",
+    "section_report_header": "7. Download Loan Clarity Report",
+    "report_ready_text": "Your loan summary, EMI scenario, verification checks, and questions for the bank are ready in your selected language.",
+    "download_pdf_btn": "Download PDF Report",
+    "download_md_btn": "Download Markdown Report",
+    "unlock_report_info": "Upload both documents and complete verification (or run the calculator) to generate your Loan Clarity Report.",
+    "footer_text": "LoanLens AI | Multilingual Rural & Retail Borrower Companion | Informational purposes only.",
+    "privacy_note_caption": "Documents are processed in memory during your session. Always verify final terms with your bank."
+  },
+  "status": {
+    "MATCH": "Match",
+    "POTENTIAL_MISMATCH": "Potential Mismatch",
+    "INCOMPLETE": "Incomplete",
+    "MATCH_message": "Both documents show the same value.",
+    "POTENTIAL_MISMATCH_message": "The numbers or terms in the KFS and Agreement do not match. Ask the bank which one applies and get it in writing.",
+    "INCOMPLETE_message": "This detail could not be read from one or both documents. Check the original paper or PDF yourself.",
+    "INCOMPLETE_compare_error": "The values in the two documents could not be compared reliably. Please check the original document text.",
+    "interest_type_fixed": "Fixed Rate (does not change during loan)",
+    "interest_type_floating": "Floating Rate (can go up or down with market rates)"
+  },
+  "fields": {
+    "loan_amount": {
+      "label": "Loan Amount (Sanctioned Principal)",
+      "explain": "The total loan amount the bank has approved for you before deducting any fees."
+    },
+    "net_disbursed_amount": {
+      "label": "Net Amount Disbursed (In Hand)",
+      "explain": "The actual money deposited into your bank account after deducting processing fee, insurance, or stamp duty."
+    },
+    "interest_rate": {
+      "label": "Annual Interest Rate",
+      "explain": "The yearly interest percentage charged on the loan balance."
+    },
+    "apr": {
+      "label": "APR (Annual Percentage Rate)",
+      "explain": "The true yearly cost of your loan including both interest and mandatory fees such as processing fee."
+    },
+    "interest_type": {
+      "label": "Interest Rate Type (Fixed / Floating)",
+      "explain": "Whether your interest rate stays the same (Fixed) or can change later (Floating)."
+    },
+    "tenure_months": {
+      "label": "Loan Tenure (Repayment Period)",
+      "explain": "Total number of months you have to repay the full loan."
+    },
+    "emi": {
+      "label": "Monthly EMI (Instalment)",
+      "explain": "The fixed amount you pay every month until the loan is repaid."
+    },
+    "processing_fee": {
+      "label": "Processing Fee (Amount)",
+      "explain": "A one-time charge the bank takes for preparing and approving your loan."
+    },
+    "processing_fee_percentage": {
+      "label": "Processing Fee (%)",
+      "explain": "Processing fee shown as a percentage of your loan amount."
+    },
+    "insurance_premium": {
+      "label": "Insurance Premium",
+      "explain": "Money charged for loan or life insurance bundled with the loan. Ask if it is optional."
+    },
+    "stamp_duty": {
+      "label": "Stamp Duty",
+      "explain": "Government tax paid for making the legal loan agreement."
+    },
+    "documentation_fee": {
+      "label": "Documentation Fee",
+      "explain": "Fee charged by the bank for paperwork and checking your documents."
+    },
+    "foreclosure_charge": {
+      "label": "Foreclosure Charge (Amount)",
+      "explain": "Extra fee charged if you close and pay off the entire loan early."
+    },
+    "foreclosure_charge_percentage": {
+      "label": "Foreclosure Charge (%)",
+      "explain": "Percentage penalty charged if you pay off the full loan before the due period."
+    },
+    "prepayment_charge": {
+      "label": "Prepayment Charge (Amount)",
+      "explain": "Fee charged if you pay extra money early to reduce your loan."
+    },
+    "prepayment_charge_percentage": {
+      "label": "Prepayment Charge (%)",
+      "explain": "Percentage fee charged when you make an extra part-payment before schedule."
+    },
+    "penal_charge": {
+      "label": "Penal Charge (Amount)",
+      "explain": "Extra penalty charged if you miss a payment or break a loan rule."
+    },
+    "penal_charge_percentage": {
+      "label": "Penal Charge (%)",
+      "explain": "Extra penalty percentage charged on overdue amounts."
+    },
+    "late_payment_fee": {
+      "label": "Late Payment Fee (Amount)",
+      "explain": "Fine charged if your monthly EMI is paid after the due date."
+    },
+    "late_payment_fee_percentage": {
+      "label": "Late Payment Fee (%)",
+      "explain": "Percentage fine charged on a delayed monthly EMI."
+    },
+    "bounce_charge": {
+      "label": "Cheque / NACH Bounce Charge",
+      "explain": "Penalty charged if your bank account does not have enough balance on the auto-debit (NACH) or cheque date."
+    }
+  },
+  "explanations": {
+    "summary_compared": "LoanLens AI compared {count} loan items between your KFS (summary sheet) and Loan Agreement.",
+    "summary_matches": "{count} item(s) match between the KFS and the Loan Agreement.",
+    "summary_mismatches": "{count} potential difference(s) were found. Please ask your bank to clarify these in writing before signing.",
+    "summary_incomplete": "{count} item(s) had missing details in one or both documents.",
+    "summary_all_match": "All supported items checked by LoanLens AI match between both documents.",
+    "summary_mismatch_detail": "{field}: The KFS shows {kfs_value}, while the Agreement shows {agreement_value}.",
+    "summary_emi": "Your estimated monthly EMI (fixed monthly payment) is {emi} per month.",
+    "summary_total_repayment": "Over the full loan period, your estimated total repayment (principal + interest) is {total_repayment}.",
+    "summary_total_interest": "Out of that, estimated total interest cost is {total_interest}.",
+    "question_mismatch": "My KFS shows {kfs_value} for {field}, whereas the Loan Agreement shows {agreement_value}. Which one is final for my loan? Please confirm in writing.",
+    "question_incomplete": "Could you clearly tell me the final {field} and show me where it is written in my KFS and Loan Agreement?",
+    "question_default": "Please confirm in writing that all terms in the KFS and Loan Agreement match and are the final terms for my loan.",
+    "overall_message": "LoanLens AI gives you an easy-to-read review of your loan documents. A mismatch is a question to ask your bank, not proof of wrongdoing. Always confirm important numbers directly with your bank before paying or signing."
+  },
+  "report": {
+    "title": "LoanLens AI — Loan Clarity Report",
+    "generated": "Generated",
+    "language": "Report Language",
+    "report_type": "Informational Borrower Clarity Report",
+    "borrower_note_title": "Borrower Note",
+    "intro": "This report explains your uploaded loan documents in simple language without altering any contractual numbers.",
+    "section_overview": "1. Loan Overview (Original KFS Terms)",
+    "loan_amount": "Loan Amount (Sanctioned)",
+    "interest_rate": "Annual Interest Rate",
+    "tenure": "Loan Tenure",
+    "estimated_emi": "Estimated Monthly EMI",
+    "section_scenario": "2. Financial Scenario (Calculator)",
+    "principal": "Principal Amount",
+    "scenario_emi": "Estimated Monthly EMI",
+    "total_repayment": "Estimated Total Repayment",
+    "total_interest": "Estimated Total Interest",
+    "assumption_1": "Calculation assumption: Fixed annual interest rate using monthly reducing-balance method.",
+    "assumption_2": "Bank fees, GST/taxes, and insurance charges are excluded unless explicitly part of the principal.",
+    "section_verification": "3. Document Verification (KFS vs Agreement)",
+    "col_field": "Loan Term",
+    "col_status": "Status",
+    "col_kfs": "KFS Value",
+    "col_agreement": "Agreement Value",
+    "col_pages": "Pages (KFS / Agr.)",
+    "status_label": "Status",
+    "kfs_value_label": "KFS Value",
+    "kfs_page_label": "KFS Source Page",
+    "agreement_value_label": "Agreement Value",
+    "agreement_page_label": "Agreement Source Page",
+    "finding_label": "Finding",
+    "section_explanation": "4. Plain-Language Loan Explanation",
+    "section_questions": "5. Questions to Ask Your Bank / Lender",
+    "section_glossary": "6. Helpful Banking Terms Explained",
+    "section_clarification": "7. Important Clarification",
+    "section_limitations": "8. Limitations & Disclaimer",
+    "limitation_1": "This report is for borrower understanding and preparation.",
+    "limitation_2": "Extraction accuracy depends on PDF text clarity and document layout.",
+    "limitation_3": "Only supported personal/retail loan fields are automatically compared.",
+    "limitation_4": "A potential mismatch is not proof of fraud, error, or illegality.",
+    "limitation_5": "This report does not approve, reject, or modify any loan.",
+    "limitation_6": "This report does not replace official bank/NBFC disclosures.",
+    "limitation_7": "This report is not professional legal or financial advice.",
+    "pdf_filename": "LoanLens_Clarity_Report_{lang}.pdf",
+    "md_filename": "LoanLens_Clarity_Report_{lang}.md"
+  },
+  "glossary": {
+    "KFS": {
+      "term": "KFS (Key Facts Statement)",
+      "meaning": "A short, standardized summary sheet that RBI requires lenders to give you before you sign a loan. It must clearly list loan amount, interest rate, APR, fees, and EMI."
+    },
+    "loan_amount": {
+      "term": "Sanctioned Loan Amount (Principal)",
+      "meaning": "The total loan approved on paper. Remember: if fees are cut upfront, the cash you receive in your bank account (Net Disbursed Amount) may be smaller, even though you pay interest on the full sanctioned amount."
+    },
+    "interest_rate_vs_apr": {
+      "term": "Interest Rate vs APR (Annual Percentage Rate)",
+      "meaning": "Interest rate is the basic yearly rate on your loan. APR includes both interest and mandatory charges like processing fees, showing the true total yearly cost of borrowing."
+    },
+    "emi": {
+      "term": "EMI (Equated Monthly Instalment)",
+      "meaning": "Your fixed monthly payment. Each EMI pays off part of the interest and part of the principal. In early months, more goes toward interest; in later months, more reduces the principal."
+    },
+    "reducing_balance": {
+      "term": "Reducing Balance Method",
+      "meaning": "Interest is charged only on the remaining unpaid loan amount after each monthly payment, not on the original full amount for all years."
+    },
+    "fixed_vs_floating": {
+      "term": "Fixed vs Floating Interest Rate",
+      "meaning": "With a Fixed rate, your EMI stays the same. With a Floating rate, your EMI or loan period can increase or decrease if market interest rates change."
+    },
+    "foreclosure_prepayment": {
+      "term": "Foreclosure & Prepayment Charges",
+      "meaning": "Extra fee a lender may charge if you repay part of your loan early (prepayment) or close the entire loan before its end date (foreclosure)."
+    },
+    "penal_bounce": {
+      "term": "Penal & NACH/Cheque Bounce Charges",
+      "meaning": "Penalties charged if you pay an EMI late or if your bank account lacks funds when the automatic EMI debit (NACH) runs."
+    }
+  },
+  "qa": {
+    "intro": "Type any question in your language (or tap a quick question below) to understand your loan terms and numbers.",
+    "input_label": "Ask a question about your loan",
+    "input_placeholder": "Example: Why is APR higher than interest rate? What is my monthly EMI?",
+    "ask_button": "Get Answer",
+    "quick_questions_label": "Quick questions you can tap:",
+    "quick_q_emi": "What is my monthly EMI and total interest?",
+    "quick_q_apr": "What is APR and why does it matter?",
+    "quick_q_disbursed": "Why is the money in hand less than loan amount?",
+    "quick_q_mismatch": "Do my KFS and Loan Agreement match?",
+    "quick_q_early": "Can I close or repay my loan early?",
+    "quick_q_late": "What happens if I miss or delay an EMI?",
+    "answer_header": "Answer",
+    "no_question_warning": "Please type a question or tap one of the quick questions above.",
+    "no_docs_note": "Note: Upload your KFS/Agreement or enter values in the calculator so I can also show your exact loan figures.",
+    "ans_emi_with_values": "Your estimated monthly **EMI (Equated Monthly Instalment)** is **{emi}** per month for **{tenure} months** at **{rate}%** annual interest on **{principal}**. Over the full period, your estimated total repayment is **{total_repayment}**, including **{total_interest}** as total interest.",
+    "ans_emi_general": "**EMI (Equated Monthly Instalment)** is the fixed amount you pay every month until your loan is finished. It includes both principal repayment and interest. Upload your KFS or enter your loan amount, rate, and tenure in the calculator to see your exact EMI.",
+    "ans_apr_with_values": "Your **Annual Interest Rate** is **{rate}%**, while your **APR (Annual Percentage Rate)** is **{apr}%**. APR is usually higher because it includes mandatory loan charges (like processing fees) along with interest—so APR shows the true yearly cost of your loan.",
+    "ans_apr_general": "**APR (Annual Percentage Rate)** shows the true yearly cost of your loan by combining the interest rate and mandatory fees (such as processing fees). Always compare loans by APR, not just the headline interest rate.",
+    "ans_interest_with_values": "Your **Annual Interest Rate** is **{rate}%** ({interest_type}). Over your current calculator scenario, the estimated total interest is **{total_interest}**. Ask your bank if the rate is Fixed (stays constant) or Floating (changes with RBI/market rates).",
+    "ans_interest_general": "Interest is the yearly cost charged by the bank for lending you money, using the reducing-balance method where interest is calculated on the remaining unpaid balance.",
+    "ans_disbursed_with_values": "Your **Sanctioned Loan Amount** is **{loan_amount}**, while the **Net Disbursed Amount** (money credited to your bank) is **{net_disbursed}**. Banks often deduct upfront charges such as processing fee ({processing_fee}), insurance, or stamp duty before sending money to your account.",
+    "ans_disbursed_general": "Often the money credited to your account (**Net Disbursed Amount**) is slightly less than the **Sanctioned Loan Amount** because the bank deducts one-time charges like processing fee, stamp duty, or insurance premium upfront. Always check your KFS for exact deductions.",
+    "ans_fees_with_values": "Here are the fees found in your documents — Processing Fee: **{processing_fee}** ({processing_fee_pct}%), Insurance Premium: **{insurance}**, Stamp Duty: **{stamp_duty}**, Documentation Fee: **{doc_fee}**. Confirm with your lender which fees are mandatory vs optional.",
+    "ans_fees_general": "Loans may include one-time charges like **Processing Fee**, **Stamp Duty**, **Documentation Fee**, and **Insurance Premium**. RBI rules require banks to list all mandatory charges clearly in the KFS.",
+    "ans_early_with_values": "In your documents — **Foreclosure Charge** (closing the whole loan early): **{foreclosure}** ({foreclosure_pct}%); **Prepayment Charge** (paying extra early): **{prepayment}** ({prepayment_pct}%). Ask your lender in writing before paying off early so there are no surprise penalties.",
+    "ans_early_general": "**Foreclosure** means closing the full loan early; **Prepayment** means paying an extra lump sum early. Some banks charge a fee for this, while floating-rate individual loans generally have zero foreclosure penalty under RBI rules. Always confirm with your bank.",
+    "ans_late_with_values": "In your documents — **Late Payment Fee**: **{late_fee}** ({late_fee_pct}%); **Penal Charge**: **{penal}** ({penal_pct}%); **Cheque/NACH Bounce Charge**: **{bounce}**. Keep enough money in your account 1–2 days before the EMI date to avoid these penalties and protect your credit score.",
+    "ans_late_general": "If an EMI is delayed or your bank account lacks funds on the auto-debit (**NACH**) date, banks charge a **Late Payment Fee**, **Penal Charge**, or **Bounce Charge**, and it can hurt your credit history. Always keep sufficient balance before the due date.",
+    "ans_mismatch_with_values": "Out of **{total}** checked items: **{matches}** match, **{mismatches}** have potential mismatches, and **{incomplete}** are incomplete. {mismatch_list} Ask your bank in writing which value is final before signing.",
+    "ans_mismatch_general": "Upload both your **KFS** and **Loan Agreement** and click **Verify Uploaded Documents** to see if every number (loan amount, interest rate, tenure, fees) matches across both papers.",
+    "ans_tenure_with_values": "Your loan **Tenure** is **{tenure} months**. Longer tenure lowers your monthly EMI, but increases the total interest you pay over time. Try adjusting the tenure slider/box in the calculator above to compare!",
+    "ans_tenure_general": "**Loan Tenure** is the total number of months to repay the loan. Shorter tenure means higher monthly EMI but much lower total interest paid.",
+    "ans_fallback": "I checked your question carefully. Try asking about **EMI**, **Interest Rate**, **APR**, **Net Disbursed Amount**, **Processing Fee**, **Early Loan Closure (Foreclosure)**, **Late/Bounce Penalties**, or **KFS vs Agreement Mismatch**—or upload both documents above to inspect your exact numbers."
+  }
+}
