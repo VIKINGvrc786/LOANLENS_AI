@@ -256,29 +256,23 @@ The `test_*.py` files currently include sample-PDF generation and manual executi
 
 ### Reducing-balance EMI
 
-The financial engine uses:
+The financial engine uses the standard reducing-balance EMI formula:
 
-[
-EMI = rac{P \times r \times (1+r)^n}{(1+r)^n - 1}
-]
+`EMI = [P × r × (1 + r)^n] / [(1 + r)^n − 1]`
 
 Where:
 
-- (P) = Principal amount
-- (r) = Monthly interest rate
-- (n) = Number of monthly instalments
+- `P` = Principal amount
+- `r` = Monthly interest rate
+- `n` = Number of monthly instalments
 
 The monthly rate is:
 
-[
-r = rac{	ext{Annual nominal interest rate}}{12 \times 100}
-]
+`r = Annual nominal interest rate (%) / 1200`
 
 For a zero-interest loan:
 
-[
-EMI = rac{P}{n}
-]
+`EMI = P / n`
 
 The implementation uses Python's `Decimal` type and rounds monetary results to two decimal places using `ROUND_HALF_UP`.
 
