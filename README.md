@@ -6,7 +6,7 @@
 
 LoanLens AI helps borrowers review selected financial terms in a Key Facts Statement (KFS) and loan agreement, explore repayment scenarios, identify potential differences in supported monetary fields, and prepare questions to clarify with their lender.
 
-> **Project status:** Hackathon prototype. The public repository contains the Streamlit application and Python modules. The current code has a module-layout inconsistency that must be resolved before the application can be launched reliably; see [Current execution status](#current-execution-status).
+> **Project status:** Hackathon prototype. The public repository contains the Streamlit application and Python modules. The application entry point is `backend/app.py`. The farmer-specific seasonal cash-flow planner remains a proposed extension; see [Current execution status](#current-execution-status) and [Farmer borrower workflow](docs/FARMER_BORROWER_WORKFLOW.md).
 
 ---
 
@@ -14,10 +14,11 @@ LoanLens AI helps borrowers review selected financial terms in a Key Facts State
 
 - [Problem](#problem)
 - [Farmer-Specific Problem Context](#farmer-specific-problem-context)
+- [Farmer borrower workflow and product scope](docs/FARMER_BORROWER_WORKFLOW.md)
 - [What LoanLens Does](#what-loanlens-does)
 - [Current Features](#current-features)
 - [Agricultural Repayment Planner — Proposed Extension](#agricultural-repayment-planner--proposed-extension)
-- [Regional Language Accessibility — Planned](#regional-language-accessibility--planned)
+- [Regional Language Accessibility — Implemented (Prototype)](#regional-language-accessibility--implemented-prototype)
 - [How It Works](#how-it-works)
 - [Technology Stack and Model Approach](#technology-stack-and-model-approach)
 - [Project Structure](#project-structure)
