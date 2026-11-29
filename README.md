@@ -514,6 +514,12 @@ The following are potential future improvements and are not represented as compl
 
 ---
 
+## Contributors
+
+- **Varun Chippankar**
+- **Riya Amburle**
+- **Sanika Chougule**
+
 ## Contributing
 
 Contributions and feedback are welcome.
