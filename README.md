@@ -252,23 +252,19 @@ Official references:
 
 ---
 
-## Regional Language Accessibility — Planned
+## Regional Language Accessibility — Implemented (Prototype)
 
-LoanLens aims to make financial explanations accessible in the languages borrowers are comfortable using. The proposed language experience includes a language selector and simplified explanations of loan terms, fees, due dates, discrepancies and repayment scenarios.
+The current application includes a language selector and locale-backed translations for borrower-facing interface text and explanations. The repository contains locale bundles for **12 languages**: English, Hindi, Marathi, Gujarati, Bengali, Tamil, Telugu, Kannada, Malayalam, Punjabi, Odia and Assamese.
 
-Potential language coverage includes Hindi, Marathi, Gujarati, Bengali, Tamil, Telugu, Kannada, Malayalam, Punjabi and other Indian languages, with the language list to be finalised based on user needs and translation quality.
+Implemented language support includes:
+- Localized navigation, labels, instructions, messages and explanatory text through JSON locale bundles.
+- English fallback when a selected locale or translation key is unavailable.
+- Localized loan explanations, glossary content and rule-based borrower Q&A responses.
+- Markdown and PDF clarity reports generated in the selected language.
+- Regional-script font configuration for generated PDFs.
+- Normalization of supported regional numerals and parsing of localized numeric input.
 
-The planned implementation should:
-
-- Translate user-facing navigation, instructions, validation messages and explanations.
-- Support borrower inputs and explanations in selected languages where technically validated.
-- Preserve the original contractual wording and source-page references alongside translated explanations.
-- Keep amounts, dates, percentages, formulas and extracted financial values unchanged.
-- Use reviewed financial terminology and simple, locally understandable wording.
-- Fall back to English when a verified translation is unavailable.
-- Test regional fonts and script rendering in the application and generated reports.
-
-**Development status:** Multilingual translation is planned, not a feature currently implemented in the checked-in prototype. Translation must not modify source document values or financial calculations. Translated explanations should be treated as assistance for understanding, not as a replacement for the original loan contract.
+**Important boundary:** This is application-level localization and rule-based multilingual assistance. It does not translate the source PDF itself, perform OCR on scanned documents, or guarantee that every free-form question or lender-specific legal phrase will be understood. Extracted principal, interest, fee, date and repayment values remain numeric source data; translation must never alter them. The original document remains the reference for contractual wording. Financial terminology and locale bundles still require review by fluent speakers and domain reviewers before production use.
 
 ---
 
@@ -335,94 +331,44 @@ This design keeps the current financial calculations reproducible. Future AI-ass
 
 ## Project Structure
 
-The current default branch stores the application modules at the repository root:
+The current default branch organises application code under `backend/`, locale bundles under `locales/`, and automated tests under `tests/`.
 
 ```text
 LOANLENS_AI/
-├── app.py
-├── pdf_processor.py
-├── loan_extractor.py
-├── verification.py
-├── financial_engine.py
-├── explanation_engine.py
-├── report_generator.py
+├── backend/
+│   ├── app.py
+│   ├── pdf_processor.py
+│   ├── loan_extractor.py
+│   ├── verification.py
+│   ├── financial_engine.py
+│   ├── explanation_engine.py
+│   ├── qa_engine.py
+│   ├── report_generator.py
+│   ├── i18n.py
+│   └── font_manager.py
+├── locales/                 # 12 JSON locale bundles
+├── tests/
+│   ├── test_loan_analysis.py
+│   └── test_multilingual.py
+├── sample_documents/
 ├── requirements.txt
+├── BUILD_NOTES.md
 ├── PRIVACY_NOTICE.md
 ├── LICENSE
-├── README.md
-├── test_pdf.py
-├── test_agreement.py
-├── test_processor.py
-├── test_loan_extractor.py
-├── test_financial_engine.py
-└── test_verification.py
+└── README.md
 ```
 
-The `test_*.py` files currently include sample-PDF generation and manual execution scripts. They should not be interpreted as a complete automated unit-test suite. Some scripts expect a `sample_documents/` directory and generated sample PDFs.
-
----
-
-## Financial Methodology
-
-### Reducing-balance EMI
-
-The financial engine uses the standard reducing-balance EMI formula:
-
-`EMI = [P × r × (1 + r)^n] / [(1 + r)^n − 1]`
-
-Where:
-
-- `P` = Principal amount
-- `r` = Monthly interest rate
-- `n` = Number of monthly instalments
-
-The monthly rate is:
-
-`r = Annual nominal interest rate (%) / 1200`
-
-For a zero-interest loan:
-
-`EMI = P / n`
-
-The implementation uses Python's `Decimal` type and rounds monetary results to two decimal places using `ROUND_HALF_UP`.
-
-### Financial scope
-
-The calculator currently models a fixed-rate loan with monthly repayments. It does not calculate APR from all charges, determine the contractual interest rate, model floating-rate changes, or independently verify lender amortisation statements.
-
-The repayment and interest figures shown in the app are estimates based on the entered scenario. They should be checked against the lender's repayment schedule.
-
----
-
-## Current Limitations
-
-The current prototype has the following limitations:
-
-1. **Selectable text only:** Image-only or scanned PDFs require OCR, which is not integrated.
-2. **Pattern-dependent extraction:** Regex patterns may miss values when lenders use unfamiliar labels, tables, layouts or wording.
-3. **First occurrence selection:** When multiple values appear for one field, the first occurrence is selected as the primary candidate. Multiple occurrences are recorded as metadata but require manual review.
-4. **Limited verification scope:** The comparison engine checks selected monetary fields only. Interest rate, APR, tenure and percentage fields are not cross-checked.
-5. **Incomplete-field interpretation:** A field not found in selectable text is marked incomplete; the application does not determine whether the field is legally required or applicable to that particular loan.
-6. **Derived fee amounts:** A processing-fee amount can be estimated from a percentage and principal when no explicit amount is extracted.
-7. **Fixed-rate calculator:** Floating-rate changes, benchmark resets and lender-specific reset behaviour are not modelled.
-8. **Report format:** The downloadable report is Markdown, not a digitally certified or lender-approved document.
-9. **Test coverage:** Existing scripts are limited and do not constitute comprehensive automated testing across lender formats.
-10. **Production readiness:** Consent, security, retention, deletion, access control and operational support require additional implementation and validation.
-
----
+The repository also contains legacy root-level test scripts. The maintained automated test suite is under `tests/`; run it with the command in the Installation section. A passing test suite does not by itself establish production readiness or accuracy across all lender document formats.
 
 ## Current Execution Status
 
-The code and README currently have a packaging inconsistency:
+The checked-in application entry point is `backend/app.py`. Its imports reference the `backend` modules, and the locale loader resolves JSON files from the project-level `locales/` directory. Launch it from the repository root using:
 
-- `app.py` imports modules using paths such as `backend.pdf_processor`.
-- `verification.py` also imports from `backend.loan_extractor`.
-- The committed Python modules are currently stored at the repository root.
-- The default branch does not currently contain a `backend/` package or its `__init__.py` file.
+```bash
+python -m streamlit run backend/app.py
+```
 
-As a result, the application is **not verified to launch from the current checked-in directory structure**. The import layout must be made consistent before using the run command below. One option is to move the application modules into a `backend/` package and add `backend/__init__.py`; another is to update the imports to match the root-level layout. The test scripts and sample-document paths should be aligned at the same time.
-
----
+The repository includes a multilingual UI, rule-based loan-field extraction, selected-field comparison, monthly EMI calculation, borrower Q&A and Markdown/PDF report generation. The Agricultural Repayment Planner described below is **not yet implemented**. This documentation update does not claim that the application has been launched or that the complete test suite has been run in this environment.
 
 ## Installation
 
@@ -467,15 +413,19 @@ python -m pip install -r requirements.txt
 
 The current `requirements.txt` lists Streamlit and PyMuPDF.
 
-### 4. Resolve the import layout, then launch
+### 4. Launch the application
 
-After making the module imports consistent with the committed directory structure:
+Run this command from the repository root:
 
 ```bash
-python -m streamlit run app.py
+python -m streamlit run backend/app.py
 ```
 
-Streamlit normally prints a local URL in the terminal. The application should not be considered runnable until the import-layout issue and required sample/test paths have been checked.
+### 5. Run the automated tests
+
+```bash
+python -m unittest discover -s tests -v
+```
 
 ---
 
@@ -542,7 +492,7 @@ Before a public launch, the project requires appropriate privacy, security, cons
 
 The following are potential future improvements and are not represented as completed features.
 
-- [ ] Resolve and standardise the Python package/import structure.
+- [x] Organise the application modules under `backend/` and use `backend/app.py` as the entry point.
 - [ ] Add automated tests with representative KFS and agreement samples.
 - [ ] Add OCR for scanned PDFs.
 - [ ] Improve extraction for tables, varied layouts and lender-specific terminology.
@@ -552,8 +502,8 @@ The following are potential future improvements and are not represented as compl
 - [ ] Analyse floating-rate benchmarks, spreads and reset clauses.
 - [ ] Expand amortisation and repayment-schedule verification.
 - [ ] Add disbursement reconciliation and optional bank-credit matching.
-- [ ] Add multilingual borrower explanations with reviewed Indian-language terminology and reliable script rendering.
-- [ ] Build the Agricultural Repayment Planner with crop-cycle and actual cash-receipt inputs.
+- [x] Add a locale-backed language selector, localized explanations and multilingual Markdown/PDF reports for 12 languages (prototype; translation quality still requires review).
+- [ ] Build the farmer-focused Agricultural Repayment Planner with crop-cycle and actual cash-receipt inputs.
 - [ ] Simulate seasonal, quarterly and harvest-linked repayment scenarios alongside monthly EMI.
 - [ ] Add agricultural cash-flow stress tests for lower yield, lower sale prices and delayed buyer payments.
 - [ ] Keep proposed schedules clearly separate from contractual schedules and require lender approval for any rescheduling.
